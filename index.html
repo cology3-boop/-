@@ -40,7 +40,6 @@
     line-height:1.55;
     letter-spacing:-.01em;
     word-break:keep-all;
-    overflow-wrap:break-word;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3,p,dl,dd,dt,ol,ul{margin:0;padding:0}
@@ -163,8 +162,8 @@
   .rows{display:flex;flex-direction:column}
   .row{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;padding:6px 0;border-top:1px dashed var(--line-2);font-size:12.3px}
   .row:first-child{border-top:0}
-  .row dt{color:var(--ink-3);font-weight:650;overflow-wrap:anywhere}
-  .row dd{color:var(--ink);line-height:1.52;overflow-wrap:anywhere}
+  .row dt{color:var(--ink-3);font-weight:650}
+  .row dd{color:var(--ink);line-height:1.52;overflow-wrap:normal}
   .row dd em{font-style:normal;font-weight:700}
   .row dd .muted{color:var(--ink-3)}
 
