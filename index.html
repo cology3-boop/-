@@ -260,7 +260,7 @@
       <div class="kpi">
         <span class="k-label">마감 · 납부</span>
         <span class="k-value"><span id="minDday">D-7</span> <small>최단 마감</small></span>
-        <span class="k-sub">마감 임박 <b id="urgentCount">3</b>건 · 통관 부가세 2건 납부 예정 (12/10 · 12/12)</span>
+        <span class="k-sub">마감 임박 <b id="urgentCount">2</b>건 · 통관 부가세 2건 납부 완료 (12/01)</span>
       </div>
       <div class="kpi">
         <span class="k-label">진행 중 신제품</span>
@@ -278,8 +278,8 @@
 
 <nav class="tabbar" aria-label="카테고리 필터">
   <div class="wrap">
-    <button class="tab" type="button" role="tab" data-cat="all" aria-selected="true">전체 <span class="n">19</span></button>
-    <button class="tab" type="button" role="tab" data-cat="ops" aria-selected="false">마감·세무·통관 <span class="n">3</span></button>
+    <button class="tab" type="button" role="tab" data-cat="all" aria-selected="true">전체 <span class="n">21</span></button>
+    <button class="tab" type="button" role="tab" data-cat="ops" aria-selected="false">마감·세무·통관 <span class="n">5</span></button>
     <button class="tab" type="button" role="tab" data-cat="product" aria-selected="false">신제품·하드웨어 <span class="n">5</span></button>
     <button class="tab" type="button" role="tab" data-cat="grant" aria-selected="false">지원사업 <span class="n">6</span></button>
     <button class="tab" type="button" role="tab" data-cat="infra" aria-selected="false">사업체·인프라 <span class="n">5</span></button>
@@ -300,19 +300,20 @@
 
       <!-- ================= 마감 · 세무 · 통관 ================= -->
       <section class="group" data-cat="ops">
-        <div class="group-head"><h2>마감 · 세무 · 통관</h2><span>기한이 정해진 납부와 수입 통관</span></div>
+        <div class="group-head"><h2>마감 · 세무 · 통관</h2><span>기한이 정해진 납부·통관과 매월 말일 정례 업무</span></div>
         <div class="cards">
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="done">
             <div class="card-top">
               <span class="cat">통관 · 납부</span>
-              <div class="badges"><span class="dday" data-due="2026-12-10">D-9</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="st done">완료</span></div>
             </div>
             <h3>통관 부가세 2건 납부</h3>
-            <p class="desc">해외 부품 수입 통관분 부가세 고지 2건이 아직 남아 있습니다. 사업자 인터넷뱅킹 → 공과금 → 관세 납부 순서로 처리합니다.</p>
+            <p class="desc">해외 부품 수입 통관분 부가세 고지 2건을 기한 전에 모두 납부했습니다. 사업자 인터넷뱅킹 → 공과금 → 관세 납부로 처리했습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>1차 기한</dt><dd>2026-12-10 <span class="muted">(이후 금액 상향)</span></dd></div>
-              <div class="row"><dt>2차 기한</dt><dd>2026-12-12 <span class="muted">(이후 금액 상향)</span></dd></div>
+              <div class="row"><dt>납부 완료</dt><dd><em>2026-12-01</em> <span class="muted">(2건)</span></dd></div>
+              <div class="row"><dt>1차 기한</dt><dd>2026-12-10 <span class="muted">(기한 전 납부)</span></dd></div>
+              <div class="row"><dt>2차 기한</dt><dd>2026-12-12 <span class="muted">(기한 전 납부)</span></dd></div>
               <div class="row"><dt>납부 경로</dt><dd>사업자 인터넷뱅킹 → 공과금 → 관세</dd></div>
               <div class="row"><dt>금액</dt><dd class="muted">고지서 기준 (이 페이지에서는 비공개)</dd></div>
             </dl>
@@ -343,6 +344,36 @@
               <div class="row"><dt>입고</dt><dd>2026-11-30 11:28</dd></div>
               <div class="row"><dt>운송</dt><dd>UPS 국제 특송</dd></div>
               <div class="row"><dt>검수</dt><dd>수량 · 파손 · 부품 누락 확인</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="plan">
+            <div class="card-top">
+              <span class="cat">정례 · 매월 말일</span>
+              <div class="badges"><span class="dday" data-due="2026-12-31">D-30</span><span class="st plan">예정</span></div>
+            </div>
+            <h3>사무실 월세·관리비 송금</h3>
+            <p class="desc">매월 말일 사무실 임차료와 관리비를 정해진 계좌로 보내는 고정 업무입니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>주기</dt><dd>매월 말일</dd></div>
+              <div class="row"><dt>다음 일정</dt><dd>2026-12-31 <span class="muted">(12월분)</span></dd></div>
+              <div class="row"><dt>송금 항목</dt><dd>사무실 월세 · 관리비</dd></div>
+              <div class="row"><dt>금액 · 계좌</dt><dd class="muted">공개 페이지에서는 비공개</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="plan">
+            <div class="card-top">
+              <span class="cat">정례 · 매월 말일</span>
+              <div class="badges"><span class="dday" data-due="2026-12-31">D-30</span><span class="st plan">예정</span></div>
+            </div>
+            <h3>거래처 전자세금계산서 발행</h3>
+            <p class="desc">매월 말일 거래처로 끊어야 하는 전자세금계산서를 정리해 발행하는 마감 업무입니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>주기</dt><dd>매월 말일</dd></div>
+              <div class="row"><dt>다음 일정</dt><dd>2026-12-31 <span class="muted">(12월분)</span></dd></div>
+              <div class="row"><dt>발행 대상</dt><dd>거래처 전자세금계산서</dd></div>
+              <div class="row"><dt>거래처 · 금액</dt><dd class="muted">공개 페이지에서는 비공개</dd></div>
             </dl>
           </article>
 
@@ -619,9 +650,9 @@
               <div class="badges"><span class="st run">진행중</span></div>
             </div>
             <h3>거래 · 세금계산서</h3>
-            <p class="desc">제조·부품 유통 거래처와 전자세금계산서를 월 단위로 발행·수취합니다.</p>
+            <p class="desc">제조·부품 유통 거래처와 전자세금계산서를 매월 말일 기준으로 발행·수취합니다.</p>
             <dl class="rows">
-              <div class="row"><dt>발행 주기</dt><dd>월 1회 이상 <span class="muted">(2026년 3~10월)</span></dd></div>
+              <div class="row"><dt>발행 주기</dt><dd>매월 말일 <span class="muted">(2026년 3~10월 월 1회 이상 발행)</span></dd></div>
               <div class="row"><dt>거래처</dt><dd>제조·부품 유통 4곳</dd></div>
               <div class="row"><dt>관리 포인트</dt><dd>발행 누락 · 수정세금계산서</dd></div>
             </dl>
@@ -648,15 +679,8 @@
           <li>
             <span class="d">12.10</span>
             <div>
-              <p>통관 부가세 1차 납부 · MQTT 이전 점검</p>
-              <div class="meta"><span class="tag">납부 · 인프라</span><span class="dday" data-due="2026-12-10">D-9</span></div>
-            </div>
-          </li>
-          <li>
-            <span class="d">12.12</span>
-            <div>
-              <p>통관 부가세 2차 납부</p>
-              <div class="meta"><span class="tag">납부</span><span class="dday" data-due="2026-12-12">D-11</span></div>
+              <p>MQTT 클라우드 이전 점검</p>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2026-12-10">D-9</span></div>
             </div>
           </li>
           <li>
@@ -664,6 +688,13 @@
             <div>
               <p>2027년 지원사업 공고 점검</p>
               <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-28">D-27</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="d">12.31</span>
+            <div>
+              <p>매월 말일 · 사무실 월세·관리비 송금 &amp; 거래처 전자세금계산서 발행</p>
+              <div class="meta"><span class="tag">정례 · 매월</span><span class="dday" data-due="2026-12-31">D-30</span></div>
             </div>
           </li>
           <li>
@@ -706,6 +737,7 @@
           <li>데이터 기준일은 <b>2026-12-01</b>이며, 일부 항목은 확인 전 상태입니다.</li>
           <li>D-Day는 접속한 날의 <b>한국시간</b> 날짜로 자동 계산됩니다.</li>
           <li>공개 공유용으로 <b>사업자등록번호, 금액, 고지서·운송장 번호, 상세 주소, 거래처명</b>은 표시하지 않았습니다.</li>
+          <li>월세·관리비 송금과 세금계산서 발행은 <b>매월 말일 반복되는 정례 항목</b>으로, 금액·계좌·거래처 상세는 비공개입니다.</li>
         </ul>
       </section>
 
