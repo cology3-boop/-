@@ -55,7 +55,7 @@
   .bar{position:sticky;top:0;z-index:40;background:rgba(250,248,244,.86);backdrop-filter:saturate(150%) blur(10px);border-bottom:1px solid rgba(16,24,40,.08)}
   .bar-in{max-width:1240px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;gap:16px}
   .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
-  .brand .mark{width:34px;height:34px;flex:0 0 34px;border-radius:11px;background:#101b2d;display:grid;place-items:center;color:#fff;font-size:15px}
+  .brand .mark{width:34px;height:34px;flex:0 0 34px;border-radius:11px;background:#101b2d;display:grid;place-items:center;color:#fff;font-size:12.5px;font-weight:850;letter-spacing:.02em}
   .brand b{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
   .brand small{display:block;font-size:11px;color:var(--ink-3);font-weight:600;line-height:1.3}
   .switch{margin-left:auto;display:flex;align-items:center;gap:4px;background:#eae5dc;border-radius:999px;padding:4px}
@@ -109,7 +109,7 @@
   /* svg interactivity */
   .hot{cursor:pointer}
   .focus{fill:none;stroke:#2f6fed;stroke-width:0;stroke-dasharray:9 7;opacity:0;transition:opacity .2s,stroke-width .2s}
-  .hot:hover .focus,.hot:focus-visible .focus,.hot.sel .focus{opacity:.85;stroke-width:2.6}
+  .hot:hover .focus,.hot:focus-visible .focus,.hot.sel .focus{opacity:.55;stroke-width:2.2}
   .hot:focus{outline:none}
   .bubble{transition:opacity .45s ease, transform .45s ease;opacity:.42}
   .bubble.on{opacity:1}
@@ -144,7 +144,7 @@
   .pill{margin-left:auto;font-size:11px;font-weight:800;color:#0b7a55;background:#e8f7f0;border:1px solid #c9ebdb;padding:5px 10px;border-radius:999px;white-space:nowrap}
   .quote{margin:16px 0 2px;padding:13px 15px;border-radius:14px;background:#fbf7f1;border:1px solid #efe4d4;font-size:14px;color:#3f3527;font-weight:650;display:flex;gap:9px}
   .quote span{color:var(--coral);font-weight:900}
-  .detail h3{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase;margin:20px 0 9px;display:flex;align-items:center;gap:8px}
+  .detail h3{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--ink-3);margin:20px 0 9px;display:flex;align-items:center;gap:8px}
   .detail h3::after{content:"";flex:1;height:1px;background:var(--line-2)}
   .detail p.body{font-size:14px;color:var(--ink-2)}
   .d-list li{position:relative;padding-left:15px;font-size:13.5px;color:var(--ink-2);margin-top:6px}
@@ -229,7 +229,7 @@
   .bars rect:nth-child(5){animation-delay:1.6s}
   @keyframes bar{0%,100%{transform:scaleY(.62)}50%{transform:scaleY(1)}}
   .led{animation:led 2.6s steps(1,end) infinite}
-  @keyframes led{0%,44%{opacity:1}50%,100%{opacity:.15}}
+  @keyframes led{0%,44%{opacity:1}50%,100%{opacity:.34}}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,183,106,.5)}70%{box-shadow:0 0 0 7px rgba(18,183,106,0)}100%{box-shadow:0 0 0 0 rgba(18,183,106,0)}}
   @keyframes pop{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
   .bubble.pop{animation:pop .32s ease-out both}
@@ -289,7 +289,7 @@
 <header class="bar">
   <div class="bar-in">
     <a class="brand" href="./index.html">
-      <span class="mark">🏢</span>
+      <span class="mark">AI</span>
       <span><b>AI 사무실</b><small>그록 · 클로드 코드 팀</small></span>
     </a>
     <nav class="switch" aria-label="화면 전환">
@@ -342,6 +342,9 @@
           <radialGradient id="sun">
             <stop offset="0" stop-color="#ffe9a6" stop-opacity="1"/><stop offset="1" stop-color="#ffe9a6" stop-opacity="0"/>
           </radialGradient>
+          <linearGradient id="floorShade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7a5a3a" stop-opacity="0"/><stop offset="1" stop-color="#7a5a3a" stop-opacity=".12"/>
+          </linearGradient>
           <pattern id="tile" width="120" height="60" patternUnits="userSpaceOnUse">
             <rect width="120" height="60" fill="#f2e8d9"/>
             <path d="M0 30 L60 0 L120 30 L60 60 Z" fill="#ede2cf"/>
@@ -548,7 +551,7 @@
         <!-- ===== rug: claude zone ===== -->
         <g aria-hidden="true">
           <rect x="404" y="262" width="746" height="512" rx="28" fill="url(#rug)" opacity=".55"/>
-          <rect x="404" y="262" width="746" height="512" rx="28" fill="none" stroke="#dcae95" stroke-width="3" stroke-dasharray="10 8" opacity=".7"/>
+          <rect x="404" y="262" width="746" height="512" rx="28" fill="none" stroke="#dcae95" stroke-width="3" opacity="0.38"/>
         </g>
 
         <!-- ===== DESK: grok ===== -->
@@ -619,7 +622,7 @@
           <rect x="94" y="30" width="124" height="108" rx="24" fill="#46546b"/>
           <rect x="104" y="112" width="104" height="16" rx="8" fill="#38455b"/>
           <g class="breathe">
-            <rect x="106" y="96" width="100" height="96" rx="32" fill="#3b6fd4"/>
+            <rect x="106" y="96" width="100" height="58" rx="28" fill="#3b6fd4"/>
             <circle cx="156" cy="72" r="31" fill="#f8d7bd"/>
             <path d="M125 66 q6 -26 31 -26 q25 0 31 26 q-8 -14 -31 -14 q-23 0 -31 14z" fill="#2f241d"/>
             <g class="eye"><circle cx="146" cy="74" r="3.8" fill="#2a1f19"/></g>
@@ -665,7 +668,7 @@
           <rect x="94" y="30" width="124" height="108" rx="24" fill="#425a55"/>
           <rect x="104" y="112" width="104" height="16" rx="8" fill="#354a46"/>
           <g class="breathe">
-            <rect x="106" y="96" width="100" height="96" rx="32" fill="#0f9b8e"/>
+            <rect x="106" y="96" width="100" height="58" rx="28" fill="#0f9b8e"/>
             <circle cx="156" cy="72" r="31" fill="#f3cdb0"/>
             <path d="M124 68 q4 -28 32 -28 q28 0 32 28 q-10 -16 -32 -16 q-22 0 -32 16z" fill="#201a16"/>
             <g stroke="#25303c" stroke-width="1.6" fill="none">
@@ -717,7 +720,7 @@
           <rect x="94" y="30" width="124" height="108" rx="24" fill="#4b4368"/>
           <rect x="104" y="112" width="104" height="16" rx="8" fill="#3c3653"/>
           <g class="breathe">
-            <rect x="106" y="96" width="100" height="96" rx="32" fill="#7b5cf0"/>
+            <rect x="106" y="96" width="100" height="58" rx="28" fill="#7b5cf0"/>
             <circle cx="156" cy="72" r="31" fill="#efc7a9"/>
             <path d="M123 70 q2 -30 33 -30 q31 0 33 30 q-12 -18 -33 -18 q-21 0 -33 18z" fill="#221c2c"/>
             <g fill="#2b2438"><rect x="120" y="58" width="10" height="26" rx="5"/><rect x="182" y="58" width="10" height="26" rx="5"/></g>
@@ -771,7 +774,7 @@
           <rect x="94" y="30" width="124" height="108" rx="24" fill="#6a5a45"/>
           <rect x="104" y="112" width="104" height="16" rx="8" fill="#5a4b39"/>
           <g class="breathe">
-            <rect x="106" y="96" width="100" height="96" rx="32" fill="#c98a1e"/>
+            <rect x="106" y="96" width="100" height="58" rx="28" fill="#c98a1e"/>
             <circle cx="156" cy="72" r="31" fill="#f6d2b4"/>
             <path d="M124 64 q8 -22 32 -22 q24 0 32 22 q-12 4 -32 4 q-20 0 -32 -4z" fill="#3b2c1d"/>
             <g class="eye"><circle cx="146" cy="74" r="3.8" fill="#2a1f19"/></g>
@@ -813,6 +816,26 @@
           </g>
           <rect x="92" y="150" width="136" height="22" rx="5" fill="#fdf6ec" stroke="#e0c8a8"/>
           <text x="160" y="165" text-anchor="middle" font-size="11" font-weight="700" fill="#7a5a35">DOC · xlsx / 검토</text>
+        </g>
+
+        <!-- ===== floor props ===== -->
+        <g aria-hidden="true">
+          <rect y="700" width="1200" height="100" fill="url(#floorShade)"/>
+          <ellipse cx="88" cy="790" rx="54" ry="8" fill="#2b1d10" opacity=".12"/>
+          <rect x="38" y="742" width="100" height="46" rx="4" fill="#d9b183" stroke="#c09668"/>
+          <path d="M38 756 h100" stroke="#c09668"/>
+          <path d="M78 742 v46" stroke="#c9a071"/>
+          <rect x="86" y="760" width="30" height="18" rx="2" fill="#f6efe5" stroke="#d9cbb8"/>
+          <path d="M90 766 h22 M90 771 h16" stroke="#b9a488" stroke-width="1.6"/>
+          <g>
+            <ellipse cx="1128" cy="782" rx="40" ry="7" fill="#2b1d10" opacity=".12"/>
+            <g class="leafs">
+              <ellipse cx="1120" cy="700" rx="9" ry="26" fill="#4f9d69" transform="rotate(-22 1120 726)"/>
+              <ellipse cx="1140" cy="706" rx="9" ry="24" fill="#5cb077" transform="rotate(20 1140 730)"/>
+              <ellipse cx="1130" cy="686" rx="8" ry="28" fill="#3f8f5c"/>
+            </g>
+            <path d="M1106 730 h44 l-6 50 h-32 z" fill="#cfd9e6" stroke="#b7c6d8"/>
+          </g>
         </g>
 
         <!-- ===== mode tint ===== -->
