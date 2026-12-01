@@ -57,7 +57,9 @@
       linear-gradient(135deg,#0c1a2e 0%,#142846 55%,#1b3a6b 100%);
   }
   .hero .wrap{display:flex;flex-direction:column;gap:24px}
-  .eyebrow{display:flex;align-items:center;gap:11px;font-size:11px;font-weight:700;letter-spacing:.16em;color:#9db9e8;text-transform:uppercase}
+  .eyebrow{display:flex;align-items:center;gap:11px;font-size:11px;font-weight:700;letter-spacing:.16em;color:#9db9e8;text-transform:uppercase;flex-wrap:wrap}
+  .hero-link{margin-left:auto;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:12.5px;font-weight:750;text-decoration:none;letter-spacing:-.01em;text-transform:none;transition:background .18s,border-color .18s}
+  .hero-link:hover{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.5)}
   .mark{
     width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;
     font-size:12px;font-weight:800;letter-spacing:.02em;color:#0c1a2e;
@@ -212,6 +214,7 @@
   @media (max-width:620px){
     .wrap{padding:0 16px}
     .hero{padding:30px 0 32px}
+    .hero-link{margin-left:0;padding:7px 12px;font-size:12px}
     .kpi{padding:13px 14px}
     .k-value{font-size:24px}
     .cards{grid-template-columns:1fr}
@@ -240,7 +243,7 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow"><span class="mark">GM</span><span>Genius Makers · Genius Lab</span></div>
+    <div class="eyebrow"><span class="mark">GM</span><span>Genius Makers · Genius Lab</span><a class="hero-link" href="./office.html">🏢 AI 사무실 보기 <span aria-hidden="true">→</span></a></div>
     <div>
       <h1>사업 운영 현황판</h1>
       <p class="sub">2020년에 시작한 하드웨어 사업체 <b>지니어스 메이커스</b>와 2025년에 설립한 법인 <b>(주)지니어스랩</b>의 운영 상태를 한 화면에 정리했습니다. 납부·통관, 신제품 개발, 지원사업, 사업체·인프라를 카테고리별로 볼 수 있습니다.</p>
