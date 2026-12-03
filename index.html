@@ -249,7 +249,7 @@
       <p class="sub">2020년에 시작한 하드웨어 사업체 <b>지니어스 메이커스</b>와 2025년에 설립한 법인 <b>(주)지니어스랩</b>의 운영 상태를 한 화면에 정리했습니다. 납부·통관, 신제품 개발, 지원사업, 사업체·인프라를 카테고리별로 볼 수 있습니다.</p>
     </div>
     <div class="chips">
-      <span class="chip strong">데이터 기준 2026-12-01</span>
+      <span class="chip strong">데이터 기준 2026-12-04 08:00 KST</span>
       <span class="chip">D-Day 자동 계산 (한국시간)</span>
       <span class="chip">공개 공유용 · 민감 정보 비공개</span>
     </div>
@@ -262,7 +262,7 @@
       </div>
       <div class="kpi">
         <span class="k-label">마감 · 납부</span>
-        <span class="k-value"><span id="minDday">D-7</span> <small>최단 마감</small></span>
+        <span class="k-value"><span id="minDday">D-4</span> <small>최단 마감</small></span>
         <span class="k-sub">마감 임박 <b id="urgentCount">2</b>건 · 통관 부가세 2건 납부 완료 (12/01)</span>
       </div>
       <div class="kpi">
@@ -353,7 +353,7 @@
           <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">정례 · 매월 말일</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-30</span><span class="st plan">예정</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">D-27</span><span class="st plan">예정</span></div>
             </div>
             <h3>사무실 월세·관리비 송금</h3>
             <p class="desc">매월 말일 사무실 임차료와 관리비를 정해진 계좌로 보내는 고정 업무입니다.</p>
@@ -368,7 +368,7 @@
           <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">정례 · 매월 말일</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-30</span><span class="st plan">예정</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">D-27</span><span class="st plan">예정</span></div>
             </div>
             <h3>거래처 전자세금계산서 발행</h3>
             <p class="desc">매월 말일 거래처로 끊어야 하는 전자세금계산서를 정리해 발행하는 마감 업무입니다.</p>
@@ -453,6 +453,22 @@
             </dl>
           </article>
 
+          <article class="card" data-status="run">
+            <div class="card-top">
+              <span class="cat">인증 · 시험</span>
+              <div class="badges"><span class="st run">진행중</span></div>
+            </div>
+            <h3>EMI 방사 방출 시험 대응</h3>
+            <p class="desc">EMC 시험에서 잡힌 방사 노이즈를 줄이는 1차 보완을 적용했습니다. 접지와 페라이트로 전 주파수대 노이즈가 내려갔고, 남은 3개 주파수만 후속 대책을 진행 중입니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>1차 보완</dt><dd>철판 접지 · 비상스위치 페라이트</dd></div>
+              <div class="row"><dt>저감 효과</dt><dd><em>6~10 dB</em> <span class="muted">(전 주파수대)</span></dd></div>
+              <div class="row"><dt>잔여 항목</dt><dd>3개 주파수 <span class="muted">(최대 약 6 dB 부족)</span></dd></div>
+              <div class="row"><dt>후속 대책</dt><dd>근접장 확인 · 동박/접지 보강 · RC 필터</dd></div>
+              <div class="row"><dt>다음 단계</dt><dd>보완 후 재측정 → 시험 성적서 확보</dd></div>
+            </dl>
+          </article>
+
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">케이스 · 금형</span>
@@ -465,6 +481,22 @@
               <div class="row"><dt>사출 금형</dt><dd>약 350만 원 + 대당 1,800원</dd></div>
               <div class="row"><dt>금형 분기</dt><dd>약 1,750대</dd></div>
               <div class="row"><dt>다음 결정</dt><dd>출력 방식 (자체 · 외주) · 소재</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="run">
+            <div class="card-top">
+              <span class="cat">조달 · 배송</span>
+              <div class="badges"><span class="st run">진행중</span></div>
+            </div>
+            <h3>부품 배송 현황</h3>
+            <p class="desc">알리익스프레스로 주문한 시제품 부품 4건 가운데 2건이 도착했고, 2건은 국제 운송·출고 단계입니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>도착</dt><dd><em>ESL 4.2인치 모듈</em> <span class="muted">(12/02)</span></dd></div>
+              <div class="row"><dt>도착</dt><dd><em>케이스류 부품</em> <span class="muted">(12/04)</span></dd></div>
+              <div class="row"><dt>운송 중</dt><dd>AAA 배터리 홀더 · 배터리 쉘 <span class="muted">(12/04 출발)</span></dd></div>
+              <div class="row"><dt>운송 중</dt><dd>온습도 · 기압 센서 모듈 <span class="muted">(수출 통관 완료)</span></dd></div>
+              <div class="row"><dt>확인 필요</dt><dd class="muted">도착분 실물 수령 · 수량 검수</dd></div>
             </dl>
           </article>
 
@@ -494,7 +526,7 @@
           <article class="card" data-status="urgent">
             <div class="card-top">
               <span class="cat">판로 · 수출</span>
-              <div class="badges"><span class="dday" data-due="2026-12-08">D-7</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-08">D-4</span><span class="st urgent">마감임박</span></div>
             </div>
             <h3>해외 온라인 플랫폼 판로지원 (2차)</h3>
             <p class="desc">12월 안에 접수 가능한 소상공인 판로 지원사업입니다.</p>
@@ -508,7 +540,7 @@
           <article class="card" data-status="urgent">
             <div class="card-top">
               <span class="cat">온라인 홍보</span>
-              <div class="badges"><span class="dday" data-due="2026-12-10">D-9</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-10">D-6</span><span class="st urgent">마감임박</span></div>
             </div>
             <h3>소상공인 온라인 홍보 지원 (4차)</h3>
             <p class="desc">정부지원 90% 구조의 온라인 홍보비 지원. 자부담과 부가세가 별도로 붙습니다.</p>
@@ -538,7 +570,7 @@
           <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">2027년 트랙</span>
-              <div class="badges"><span class="dday" data-due="2026-12-28">D-27</span><span class="st plan">예정</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-28">D-24</span><span class="st plan">예정</span></div>
             </div>
             <h3>2027년 지원사업 공고 점검</h3>
             <p class="desc">내년 상반기 주력 사업 공고를 12월 28일에 한 번에 점검합니다.</p>
@@ -621,7 +653,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">인프라</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-30</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">D-27</span><span class="st check">검토필요</span></div>
             </div>
             <h3>MQTT 클라우드 이전 (HiveMQ 종료)</h3>
             <p class="desc">현재 쓰는 HiveMQ Cloud Serverless가 2026-12-31 서비스 종료됩니다. 12월 10일까지 대체안과 이전 계획을 정합니다.</p>
@@ -676,35 +708,42 @@
             <span class="d">12.08</span>
             <div>
               <p>해외 온라인 플랫폼 판로지원 마감</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-08">D-7</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-08">D-4</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="d">12.10</span>
+            <div>
+              <p>소상공인 온라인 홍보 지원(4차) 마감</p>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-10">D-6</span></div>
             </div>
           </li>
           <li>
             <span class="d">12.10</span>
             <div>
               <p>MQTT 클라우드 이전 점검</p>
-              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2026-12-10">D-9</span></div>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2026-12-10">D-6</span></div>
             </div>
           </li>
           <li>
             <span class="d">12.28</span>
             <div>
               <p>2027년 지원사업 공고 점검</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-28">D-27</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2026-12-28">D-24</span></div>
             </div>
           </li>
           <li>
             <span class="d">12.31</span>
             <div>
               <p>매월 말일 · 사무실 월세·관리비 송금 &amp; 거래처 전자세금계산서 발행</p>
-              <div class="meta"><span class="tag">정례 · 매월</span><span class="dday" data-due="2026-12-31">D-30</span></div>
+              <div class="meta"><span class="tag">정례 · 매월</span><span class="dday" data-due="2026-12-31">D-27</span></div>
             </div>
           </li>
           <li>
             <span class="d">12.31</span>
             <div>
               <p>HiveMQ Cloud Serverless 종료</p>
-              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2026-12-31">D-30</span></div>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2026-12-31">D-27</span></div>
             </div>
           </li>
           <li>
@@ -737,7 +776,7 @@
       <section class="panel">
         <h2><span class="dot"></span>이 페이지 안내</h2>
         <ul class="note">
-          <li>데이터 기준일은 <b>2026-12-01</b>이며, 일부 항목은 확인 전 상태입니다.</li>
+          <li>데이터 기준은 <b>2026-12-04 08:00 KST</b>이며, 일부 항목은 확인 전 상태입니다.</li>
           <li>D-Day는 접속한 날의 <b>한국시간</b> 날짜로 자동 계산됩니다.</li>
           <li>공개 공유용으로 <b>사업자등록번호, 금액, 고지서·운송장 번호, 상세 주소, 거래처명</b>은 표시하지 않았습니다.</li>
           <li>월세·관리비 송금과 세금계산서 발행은 <b>매월 말일 반복되는 정례 항목</b>으로, 금액·계좌·거래처 상세는 비공개입니다.</li>
@@ -751,7 +790,7 @@
 
 <footer class="wrap foot">
   <span>지니어스 메이커스 · (주)지니어스랩 — 사업 운영 현황판</span>
-  <span>데이터 기준 2026-12-01 · D-Day 자동 계산 (Asia/Seoul)</span>
+  <span>데이터 기준 2026-12-04 08:00 KST · D-Day 자동 계산 (Asia/Seoul)</span>
 </footer>
 
 <script>
