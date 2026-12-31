@@ -249,7 +249,7 @@
       <p class="sub">2020년에 시작한 하드웨어 사업체 <b>지니어스 메이커스</b>와 2025년에 설립한 법인 <b>(주)지니어스랩</b>의 운영 상태를 한 화면에 정리했습니다. 납부·통관, 신제품 개발, 지원사업, 사업체·인프라를 카테고리별로 볼 수 있습니다.</p>
     </div>
     <div class="chips">
-      <span class="chip strong">데이터 기준 2026-12-31 08:00 KST</span>
+      <span class="chip strong">데이터 기준 2027-01-01 08:00 KST</span>
       <span class="chip">D-Day 자동 계산 (한국시간)</span>
       <span class="chip">공개 공유용 · 민감 정보 비공개</span>
     </div>
@@ -262,8 +262,8 @@
       </div>
       <div class="kpi">
         <span class="k-label">마감 · 납부</span>
-        <span class="k-value"><span id="minDday">D-DAY</span> <small>최단 마감</small></span>
-        <span class="k-sub">마감 임박 <b id="urgentCount">17</b>건 — 오늘(12/31) D-DAY · 소상공인 경영안정 바우처(18:00) · Microsoft Copilot 로그인 기한 · 우리동네 크라우드펀딩(18:00) · HiveMQ 종료 · 월세·세금계산서 · 다음 마감 D-3 (2027-01-03 4YFN 연계 IR)</span>
+        <span class="k-value"><span id="minDday">D-2</span> <small>최단 마감</small></span>
+        <span class="k-sub">마감 임박 <b id="urgentCount">0</b>건 — 오늘(01-01) 마감 없음 · 2027년 소상공인 고용보험료(128605) 접수 시작(소상공인24 신청가능 전환) · 다음 마감 D-2 (2027-01-03 4YFN 연계 IR)</span>
       </div>
       <div class="kpi">
         <span class="k-label">진행 중 신제품</span>
@@ -272,8 +272,8 @@
       </div>
       <div class="kpi">
         <span class="k-label">지원사업 트랙</span>
-        <span class="k-value">46 <small>건 12월 마감</small></span>
-        <span class="k-sub">가장 급한 마감 D-DAY (12/31 경영안정 바우처 18:00 · Copilot 로그인) · 2027-01-04 지원사업 공고 후속 점검 D-4 · 호스팅케이알 D-15 (01-15) · 카카오톡 봇 API D-24 (01-24) · 신규 2027 소상공인 고용보험료(128605) 1/1 접수</span>
+        <span class="k-value">12 <small>건 01-08까지 마감</small></span>
+        <span class="k-sub">가장 급한 마감 D-2 (01-03 4YFN 연계 IR) · 2027-01-04 지원사업 공고 후속 점검 D-3 · 01-06 스마트공장·AX실증밸리 D-5 · 01-08 마감 6건 D-7 · 호스팅케이알 D-14 (01-15) · 카카오톡 봇 API D-23 (01-24) · 2027 소상공인 고용보험료(128605) 01-01 신청가능</span>
       </div>
     </div>
   </div>
@@ -281,10 +281,10 @@
 
 <nav class="tabbar" aria-label="카테고리 필터">
   <div class="wrap">
-    <button class="tab" type="button" role="tab" data-cat="all" aria-selected="true">전체 <span class="n">113</span></button>
-    <button class="tab" type="button" role="tab" data-cat="ops" aria-selected="false">마감·세무·통관 <span class="n">8</span></button>
+    <button class="tab" type="button" role="tab" data-cat="all" aria-selected="true">전체 <span class="n">119</span></button>
+    <button class="tab" type="button" role="tab" data-cat="ops" aria-selected="false">마감·세무·통관 <span class="n">9</span></button>
     <button class="tab" type="button" role="tab" data-cat="product" aria-selected="false">신제품·하드웨어 <span class="n">9</span></button>
-    <button class="tab" type="button" role="tab" data-cat="grant" aria-selected="false">지원사업 <span class="n">87</span></button>
+    <button class="tab" type="button" role="tab" data-cat="grant" aria-selected="false">지원사업 <span class="n">92</span></button>
     <button class="tab" type="button" role="tab" data-cat="infra" aria-selected="false">사업체·인프라 <span class="n">9</span></button>
     <div class="legend" aria-hidden="true">
       <span class="st done">완료</span>
@@ -384,48 +384,65 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">개인 · 계정</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>Microsoft Copilot 환경 변경 — 로그인 기한</h3>
-            <p class="desc">Microsoft가 Copilot을 하나의 앱으로 통합한 새 환경으로 옮기고 있습니다. <em>2026-12-31</em>까지 copilot.com 또는 Copilot 앱에 연결된 Microsoft 계정으로 로그인해야 기존 Copilot 기록과 적격 콘텐츠가 유지·이전됩니다. 기한 뒤에는 이전되지 않은 콘텐츠를 옮길 수 없습니다. <em>오늘(12/31)</em>이 로그인 기한입니다.</p>
+            <p class="desc">Microsoft가 Copilot을 하나의 앱으로 통합한 새 환경으로 옮기고 있습니다. <em>2026-12-31</em>까지 copilot.com 또는 Copilot 앱에 연결된 Microsoft 계정으로 로그인해야 기존 Copilot 기록과 적격 콘텐츠가 유지·이전됩니다. 기한 뒤에는 이전되지 않은 콘텐츠를 옮길 수 없습니다. <em>12/31</em> 로그인 기한이 지났습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>로그인 기한</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · D-DAY · 기존 기록·적격 콘텐츠 유지)</span></dd></div>
+              <div class="row"><dt>로그인 기한</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 마감 · 기존 기록·적격 콘텐츠 유지)</span></dd></div>
               <div class="row"><dt>방법</dt><dd>copilot.com 방문 또는 Copilot 앱 설치 → 이 계정에 연결된 Microsoft 계정으로 로그인</dd></div>
               <div class="row"><dt>이후</dt><dd class="muted">기한 후 미이전 콘텐츠는 마이그레이션 불가</dd></div>
               <div class="row"><dt>안내</dt><dd>2026-12-23 Microsoft 메일</dd></div>
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">정례 · 매월 말일</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-31">D-30</span><span class="st plan">예정</span></div>
             </div>
             <h3>사무실 월세·관리비 송금</h3>
-            <p class="desc">매월 말일 사무실 임차료와 관리비를 정해진 계좌로 보내는 고정 업무입니다. <em>오늘(12/31)</em>이 12월분 송금일입니다.</p>
+            <p class="desc">매월 말일 사무실 임차료와 관리비를 정해진 계좌로 보내는 고정 업무입니다. 12월분(2026-12-31) 일정이 지났고, 다음 일정은 <em>2027-01-31</em>(1월분)입니다.</p>
             <dl class="rows">
               <div class="row"><dt>주기</dt><dd>매월 말일</dd></div>
-              <div class="row"><dt>다음 일정</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 12월분)</span></dd></div>
+              <div class="row"><dt>다음 일정</dt><dd><em>2027-01-31</em> <span class="muted">(1월분)</span></dd></div>
+              <div class="row"><dt>이전 일정</dt><dd>2026-12-31 <span class="muted">(12월분 · 일정 지남)</span></dd></div>
               <div class="row"><dt>송금 항목</dt><dd>사무실 월세 · 관리비</dd></div>
               <div class="row"><dt>금액 · 계좌</dt><dd class="muted">공개 페이지에서는 비공개</dd></div>
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="done">
             <div class="card-top">
               <span class="cat">정례 · 매월 말일</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="st done">완료</span></div>
             </div>
             <h3>거래처 전자세금계산서 발행</h3>
-            <p class="desc">매월 말일 거래처로 끊어야 하는 전자세금계산서를 정리해 발행하는 마감 업무입니다. <em>오늘(12/31)</em>이 12월분 발행일입니다.</p>
+            <p class="desc">매월 말일 거래처로 끊어야 하는 전자세금계산서를 정리해 발행하는 마감 업무입니다. <em>12월분 발행을 2026-12-31 16:41에 완료</em>했습니다(국세청 전자세금계산서 발급 안내 수신).</p>
             <dl class="rows">
               <div class="row"><dt>주기</dt><dd>매월 말일</dd></div>
-              <div class="row"><dt>다음 일정</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 12월분)</span></dd></div>
+              <div class="row"><dt>이번 달 발행</dt><dd><em>2026-12-31 16:41</em> <span class="muted">(전자세금계산서 발급 안내 수신 · 완료)</span></dd></div>
+              <div class="row"><dt>다음 일정</dt><dd><em>2027-01-31</em> <span class="muted">(1월분)</span></dd></div>
               <div class="row"><dt>발행 대상</dt><dd>거래처 전자세금계산서</dd></div>
               <div class="row"><dt>거래처 · 금액</dt><dd class="muted">공개 페이지에서는 비공개</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="done">
+            <div class="card-top">
+              <span class="cat">계정 · 서비스</span>
+              <div class="badges"><span class="st done">완료</span></div>
+            </div>
+            <h3>한컴오피스 클라우드 기업용 요금제 업그레이드</h3>
+            <p class="desc">한컴오피스 클라우드 '지니어스' 조직이 12/31 오전 삭제 안내를 받은 뒤, 같은 날 <em>15:30 기업용 요금제로 업그레이드</em>됐다는 안내를 받았습니다. 그 전 15:28 Google 계정 로그인으로 Hancom account에 프로필 정보(이름·프로필 사진·이메일)가 공유된 기록이 있습니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>조직 삭제 안내</dt><dd>2026-12-31 09:01 <span class="muted">(조직·구성원 정보, 서비스 이용 기록 삭제 안내)</span></dd></div>
+              <div class="row"><dt>Google 로그인</dt><dd>2026-12-31 15:28 <span class="muted">(Google 계정으로 Hancom account 로그인)</span></dd></div>
+              <div class="row"><dt>업그레이드</dt><dd><em>2026-12-31 15:30</em> <span class="muted">(기업용 요금제 전환 안내 수신 · 완료)</span></dd></div>
+              <div class="row"><dt>확인 필요</dt><dd class="muted">기존 조직 문서 보관·백업 여부 확인</dd></div>
             </dl>
           </article>
 
@@ -450,7 +467,7 @@
               <div class="row"><dt>취소·환불 확인</dt><dd>2026-12-10 <span class="muted">(JLCPCB 담당자 회신 — 취소·환불 처리 완료)</span></dd></div>
               <div class="row"><dt>환불</dt><dd><em>영업일 2~14일</em> <span class="muted">(계정으로 반환)</span></dd></div>
               <div class="row"><dt>품질보고</dt><dd><em>after-sales 새 답장 도착</em> <span class="muted">(12/25 19:06 · 품질 이슈 보고 #Y38 — 확인·회신 필요)</span></dd></div>
-              <div class="row"><dt>경과</dt><dd>2026-12-31 기준 <em>21일 경과</em> <span class="muted">(영업일 약 15일 · 입금 통지 대기)</span></dd></div>
+              <div class="row"><dt>경과</dt><dd>2027-01-01 기준 <em>22일 경과</em> <span class="muted">(영업일 약 16일 · 입금 통지 대기)</span></dd></div>
               <div class="row"><dt>사유</dt><dd>Gerber 패드 오류 확인 → 부품 재선택 없이 재주문</dd></div>
               <div class="row"><dt>확인 필요</dt><dd class="muted">계정 내 환불 입금 반영 확인</dd></div>
               <div class="row"><dt>다음</dt><dd>환불 입금 반영 확인 · JLCPCB 품질보고 #Y38 새 답장 확인·회신 <span class="muted">(재주문 보드 Y38은 12/21 배송 완료, 3D 프린팅 케이스는 12/23 포장 완료·E-POST 픽업 대기)</span></dd></div>
@@ -559,7 +576,7 @@
               <div class="badges"><span class="st run">진행중</span></div>
             </div>
             <h3>부품 배송 · 발주 현황</h3>
-            <p class="desc">12/25 알리익스프레스 <em>M2~M6 황동 열압입 인서트 · Ender 3 노즐 · M1.2~1.6 나사</em> 묶음이 <em>배송 완료</em>됐고(도착 9건), 12/25 새로 주문한 5건(T12 열 삽입 팁 세트 · USBASP AVR 프로그래머 KIT · 실리콘 먼지 방지 플러그 Type C · 육각 손잡이 와이어 꼬임 도구 · 품명 미표시 1건)은 같은 날 전부 <em>발송 완료</em>로 넘어갔고, 그중 <em>실리콘 먼지 방지 플러그 Type C · 육각 손잡이 와이어 꼬임 도구 · M2/M3 실리콘 고무 댐퍼</em> 3종은 12/26 <em>발송 국가에서 출발</em>(국제 운송 중) → 12/27 <em>목적지 국가/지역(국내) 도착</em> → 12/28 <em>통관 완료</em> → 12/29 <em>배송센터 출고</em> → 12/29 <em>배송 완료</em>로 갱신됐습니다. 엘레파츠 <em>MCU 부품(PY32F003F18P6TU 소량)</em>은 상품 준비 중이며 발송 예정일이 2027-01-05로 안내됐습니다.</p>
+            <p class="desc">12/25 알리익스프레스 <em>M2~M6 황동 열압입 인서트 · Ender 3 노즐 · M1.2~1.6 나사</em> 묶음이 <em>배송 완료</em>됐고(도착 9건), 12/25 새로 주문한 5건(T12 열 삽입 팁 세트 · USBASP AVR 프로그래머 KIT · 실리콘 먼지 방지 플러그 Type C · 육각 손잡이 와이어 꼬임 도구 · 품명 미표시 1건)은 같은 날 전부 <em>발송 완료</em>로 넘어갔고, 그중 <em>실리콘 먼지 방지 플러그 Type C · 육각 손잡이 와이어 꼬임 도구 · M2/M3 실리콘 고무 댐퍼</em> 3종은 12/26 <em>발송 국가에서 출발</em>(국제 운송 중) → 12/27 <em>목적지 국가/지역(국내) 도착</em> → 12/28 <em>통관 완료</em> → 12/29 <em>배송센터 출고</em> → 12/29 <em>배송 완료</em>로 갱신됐습니다. 엘레파츠 <em>MCU 부품(PY32F003F18P6TU 소량)</em>은 상품 준비 중이며 발송 예정일이 2027-01-05로 안내됐습니다. 12/25 주문 5건 가운데 4건은 12/31 17:51 <em>배송 완료 확인 대기 중</em> 안내가 와 곧 완료 처리될 예정이며(수령 확인 필요), 1건은 관련 메일이 확인되지 않았습니다.</p>
             <dl class="rows">
               <div class="row"><dt>도착</dt><dd><em>4.2인치 ESL 모듈</em> <span class="muted">(12/02)</span></dd></div>
               <div class="row"><dt>도착</dt><dd><em>케이스 · 배터리 홀더</em> <span class="muted">(12/04)</span></dd></div>
@@ -576,10 +593,12 @@
               <div class="row"><dt>발송 완료</dt><dd><em>NBR O링 50개입 (CS 1mm · OD 37)</em> <span class="muted">(12/19 발송 완료)</span></dd></div>
               <div class="row"><dt>발송 완료</dt><dd><em>소형 부품 주문 1건</em> (상품명 미표기) <span class="muted">(12/20 발송 완료 · 상품명 확인 필요)</span></dd></div>
               <div class="row"><dt>발송 완료</dt><dd><em>12/25 신규 주문 5건</em> — T12 열 삽입 팁 세트 · USBASP AVR 프로그래머 KIT · 실리콘 먼지 방지 플러그(Type C) · 육각 손잡이 와이어 꼬임 도구 · 품명 미표시 1건 <span class="muted">(12/25 주문 → 12/25 발송 완료)</span></dd></div>
+              <div class="row"><dt>배송 완료 확인 대기</dt><dd><em>12/25 주문 4건</em> — T12 열 삽입 팁 세트(T12 Full Set) · USBASP AVR 프로그래머 KIT · 육각 손잡이 와이어 꼬임 도구 · 품명 미표시 1건 <span class="muted">(12/31 17:51 안내 · 곧 완료 처리 예정 · 미수령 시 반품/환불 신청)</span></dd></div>
+              <div class="row"><dt>메일 미확인</dt><dd class="muted">12/25 주문 1건 — 관련 메일 검색 결과 없음 (배송 상태 미확인)</dd></div>
               <div class="row"><dt>도착</dt><dd><em>실리콘 먼지 방지 플러그(Type C) · 육각 손잡이 와이어 꼬임 도구 · M2/M3 실리콘 고무 댐퍼</em> <span class="muted">(12/28 통관 완료 → 12/29 배송센터 출고 → 12/29 배송 완료)</span></dd></div>
               <div class="row"><dt>신규 발주</dt><dd><em>UL2464 26AWG 6C 통신선 1m × 4</em> <span class="muted">(12/11 네이버페이 발주 · 자동구매확정 12/22)</span></dd></div>
               <div class="row"><dt>발송 예정</dt><dd><em>엘레파츠 MCU 부품 (PY32F003F18P6TU 소량)</em> <span class="muted">(12/22 주문 · 상품 준비 중 · 발송 예정일 2027-01-05)</span></dd></div>
-              <div class="row"><dt>확인 필요</dt><dd class="muted">도착분 실물 수령 · 수량 검수 · 알리 배송 완료 3종(12/29) 포함 12/25 발송 5건 도착 확인 · 엘레파츠 발송 예정(2027-01-05) 확인</dd></div>
+              <div class="row"><dt>확인 필요</dt><dd class="muted">도착분 실물 수령 · 수량 검수 · 12/25 주문 4건 배송 완료 확인 대기(12/31) → 수령 확인 · 12/25 주문 1건 상태 확인 · 엘레파츠 발송 예정(2027-01-05) 확인</dd></div>
             </dl>
           </article>
 
@@ -604,9 +623,9 @@
               <div class="badges"><span class="st run">진행중</span></div>
             </div>
             <h3>PCB 발주 · 생산 현황</h3>
-            <p class="desc">블링키 Rev0.5 5pcs는 12/10 E-POST로 출고돼 12/31 기준 21일째 픽업을 기다리고 있고, UPS로 온 5pcs는 12/10 도착했습니다. U2 패드 문제로 취소한 신규 보드는 재주문분(Blinky_Mini_Gerber_JLCPCB_Y38 · SMT)이 12/19 포장·UPS Express로 출고돼 <em>12/21 배송 완료</em>됐습니다. 3D 프린팅 케이스(상·하단 각 5개)는 12/17 승인 후 제작을 마쳐 <em>12/23 포장 완료 · E-POST 픽업 대기</em> 상태입니다. 12/24·12/25 JLCPCB after-sales 품질보고(#Y38) 답장이 이어져 확인·회신이 필요합니다.</p>
+            <p class="desc">블링키 Rev0.5 5pcs는 12/10 E-POST로 출고돼 01-01 기준 22일째 픽업을 기다리고 있고, UPS로 온 5pcs는 12/10 도착했습니다. U2 패드 문제로 취소한 신규 보드는 재주문분(Blinky_Mini_Gerber_JLCPCB_Y38 · SMT)이 12/19 포장·UPS Express로 출고돼 <em>12/21 배송 완료</em>됐습니다. 3D 프린팅 케이스(상·하단 각 5개)는 12/17 승인 후 제작을 마쳐 <em>12/23 포장 완료 · E-POST 픽업 대기</em> 상태입니다. 12/24·12/25 JLCPCB after-sales 품질보고(#Y38) 답장이 이어져 확인·회신이 필요합니다.</p>
             <dl class="rows">
-              <div class="row"><dt>출고</dt><dd><em>Gerber_Blinky_Rev0.5_Y36 5pcs</em> <span class="muted">(12/10 E-POST · 패키징 완료 · 21일째 픽업 대기)</span></dd></div>
+              <div class="row"><dt>출고</dt><dd><em>Gerber_Blinky_Rev0.5_Y36 5pcs</em> <span class="muted">(12/10 E-POST · 패키징 완료 · 22일째 픽업 대기)</span></dd></div>
               <div class="row"><dt>도착</dt><dd><em>safeblink_police_gerber_Y35 5pcs</em> <span class="muted">(12/10 UPS 배송 완료)</span></dd></div>
               <div class="row"><dt>재주문 도착</dt><dd><em>Blinky_Mini_Gerber_JLCPCB_Y38 5pcs · SMT</em> <span class="muted">(12/19 포장·UPS Express 출고 · 12/21 배송 완료 · 수령 확인)</span></dd></div>
               <div class="row"><dt>케이스 출고</dt><dd><em>Blinky Mini 3D 프린팅 케이스 상·하단 각 5개</em> <span class="muted">(12/17 16:35 검토 승인 → 12/23 포장 완료 · E-POST 픽업 대기 · 운송장 표시 1~2일)</span></dd></div>
@@ -816,15 +835,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">펀딩 · 판로</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>우리동네 크라우드펀딩 지원사업</h3>
-            <p class="desc">소상공인이 크라우드펀딩으로 자금을 모으도록 플랫폼 이용과 제작을 지원하는 사업. 직접 개발 제품의 첫 펀딩과 바로 연결되는 트랙입니다. <em>오늘 18:00</em> 마감입니다.</p>
+            <p class="desc">소상공인이 크라우드펀딩으로 자금을 모으도록 플랫폼 이용과 제작을 지원하는 사업. 직접 개발 제품의 첫 펀딩과 바로 연결되는 트랙입니다. <em>12/31 18:00</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(오늘 · 예산 소진 시 조기 마감)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(기한 경과 · 마감 · 예산 소진 시 조기 마감)</span></dd></div>
               <div class="row"><dt>모집 규모</dt><dd>1,333개사</dd></div>
               <div class="row"><dt>대상</dt><dd>소상공인</dd></div>
               <div class="row"><dt>방식</dt><dd>리워드형 — 와디즈·오마이컴퍼니·해피빈 <span class="muted">(개인사업자 가능)</span></dd></div>
@@ -838,7 +857,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · 환경</span>
-              <div class="badges"><span class="dday" data-due="2027-04-30">D-120</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-04-30">D-119</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2026년 클린제조환경조성 사업 공급기업 모집 (소공인)</h3>
             <p class="desc">소상공인시장진흥공단이 소공인 대상 클린제조환경조성 사업의 공급기업을 모집합니다. 소상공인24에 연중 공고로 올라 있으며, 12/30~12/31 스캔 기준 신청가능 목록상 <em>2027-04-30 00:00</em> 마감으로 표시돼 있습니다(12/20 확인 당시 12/31 00:00 표기).</p>
@@ -902,15 +921,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">수출 · 서비스</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>2027년 서비스 BM 해외진출 지원사업 (KOTRA)</h3>
-            <p class="desc">KOTRA가 서비스 분야 국내 중소·중견기업의 해외진출을 단계별로 지원하는 2027년 사업입니다. 에듀테크 <em>디바이스</em>와 ICT 기반 비즈니스 서비스 모델도 대상 분야에 들어갑니다. <em>오늘(12/31)</em> 마감입니다.</p>
+            <p class="desc">KOTRA가 서비스 분야 국내 중소·중견기업의 해외진출을 단계별로 지원하는 2027년 사업입니다. 에듀테크 <em>디바이스</em>와 ICT 기반 비즈니스 서비스 모델도 대상 분야에 들어갑니다. <em>12/31</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · D-DAY)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 마감)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>산업통상부 · KOTRA</dd></div>
               <div class="row"><dt>대상</dt><dd>해외진출 유망 서비스 분야 국내 중소·중견기업</dd></div>
               <div class="row"><dt>분야</dt><dd>프랜차이즈 · 에듀테크(콘텐츠·플랫폼·<em>디바이스</em>) · 콘텐츠 · 헬스케어 · <em>ICT</em> · 기타 용역·무체물 기반 서비스</dd></div>
@@ -923,7 +942,7 @@
           <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">R&amp;D</span>
-              <div class="badges"><span class="dday" data-due="2027-01-06">D-6</span><span class="st plan">예정</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-06">D-5</span><span class="st plan">예정</span></div>
             </div>
             <h3>과기정통부 AX실증밸리 조성 (R&amp;D)</h3>
             <p class="desc">2027년 AX실증밸리조성 신규과제 공고. 도시·생활 혁신 분야 등 AX 실증 과제를 IRIS에서 접수합니다.</p>
@@ -985,16 +1004,16 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">소상공인 · 비용</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>소상공인 경영안정 바우처</h3>
-            <p class="desc">경영 비용 부담을 덜어 주는 25만 원 바우처. 신청 마감이 12/18에서 <em>12/31 18:00</em>으로 연장(중기부 시행 수정 공고 확정)됐고, 바우처 사용기한도 2027-02-26까지 늘어났습니다. 다만 <em>소상공인24 목록에는 12/18 18:00 신청마감</em>으로 표시돼 수정 공고와 엇갈립니다 — 접수처 재확인이 필요합니다. <em>오늘 18:00</em> 마감입니다.</p>
+            <p class="desc">경영 비용 부담을 덜어 주는 25만 원 바우처. 신청 마감이 12/18에서 <em>12/31 18:00</em>으로 연장(중기부 시행 수정 공고 확정)됐고, 바우처 사용기한도 2027-02-26까지 늘어났습니다. <em>2026-12-31 18:00 마감</em>으로 종료됐으며, 기업마당 상세에 추가 연장 내용은 없습니다(소상공인24 목록은 12/18 18:00 마감으로 표시돼 엇갈렸습니다).</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(오늘 · 연장 공고 기준 · 예산 소진 시까지)</span></dd></div>
-              <div class="row"><dt>목록 불일치</dt><dd class="muted">소상공인24 목록은 2026-12-18 18:00 신청마감으로 표시 — 수정 공고(12/31 18:00)와 불일치 · 재확인 필요</dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(기한 경과 · 마감 · 추가 연장 없음)</span></dd></div>
+              <div class="row"><dt>연장 여부</dt><dd class="muted">기업마당 상세에 추가 연장 내용 없음 — 2026-12-31 18:00 마감 (소상공인24 목록은 12/18 18:00 표기로 엇갈렸음)</dd></div>
               <div class="row"><dt>기존 마감</dt><dd>2026-12-18</dd></div>
               <div class="row"><dt>지원</dt><dd>1개사당 25만 원 한도</dd></div>
               <div class="row"><dt>사용처</dt><dd>공과금 · 4대보험료 · 차량연료비 · 전통시장 화재공제료</dd></div>
@@ -1007,7 +1026,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · 설비</span>
-              <div class="badges"><span class="dday" data-due="2027-01-06">D-6</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-06">D-5</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 스마트공장 구축지원 (수정공고)</h3>
             <p class="desc">제조 공정 자동화·고도화를 지원하는 2027년 공고. 12/24 수정공고가 새로 올라왔습니다(정부일반형 지원한도 합산기준, 공급기업 Pool 등록기준, 전문기업 가점 대상 명확화). 12/07부터 접수 중입니다.</p>
@@ -1035,15 +1054,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">입주 · 공간</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>2027 서울창업성장센터 입주기업 모집</h3>
-            <p class="desc">성북구 KIST 캠퍼스 안 창업성장센터 입주 모집. 임대료 없이 시설이용료만 부담하는 조건입니다. 12/09에 올라온 신규 공고입니다. <em>오늘 18:00</em> 마감입니다.</p>
+            <p class="desc">성북구 KIST 캠퍼스 안 창업성장센터 입주 모집. 임대료 없이 시설이용료만 부담하는 조건입니다. 12/09에 올라온 신규 공고입니다. <em>12/31 18:00</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(오늘 · D-DAY)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(기한 경과 · 마감)</span></dd></div>
               <div class="row"><dt>위치</dt><dd>서울 성북구 KIST V1동</dd></div>
               <div class="row"><dt>비용</dt><dd><em>임대료 없음</em> — 시설이용료 월 3,510원/㎡ 자부담</dd></div>
               <div class="row"><dt>기간</dt><dd>최대 4년</dd></div>
@@ -1090,15 +1109,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">입주 · 공간</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>한전KDN 'KDN 이음밸리' 입주기업 모집 (상시)</h3>
-            <p class="desc">한전KDN 서울본부(강동구)가 운영하는 창업지원공간 입주 모집(12/17 신규 공고). ICT·AI·클라우드·IoT·데이터·전기·에너지 분야 기업이 대상입니다. <em>오늘 18:00</em> 마감입니다.</p>
+            <p class="desc">한전KDN 서울본부(강동구)가 운영하는 창업지원공간 입주 모집(12/17 신규 공고). ICT·AI·클라우드·IoT·데이터·전기·에너지 분야 기업이 대상입니다. <em>12/31 18:00</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(오늘 · 상시 접수 표기)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31 18:00</em> <span class="muted">(기한 경과 · 마감 · 상시 접수 표기)</span></dd></div>
               <div class="row"><dt>위치</dt><dd>서울 강동구 <span class="muted">(한전KDN 서울본부)</span></dd></div>
               <div class="row"><dt>자격</dt><dd>ICT·AI·클라우드·IoT·데이터·전기·에너지 관련 중소기업 · 창업 7년 미만 창업기업 · 벤처기업 <span class="muted">(전국 · 사회적기업·여성기업은 강동구 소재)</span></dd></div>
               <div class="row"><dt>제출</dt><dd>입주신청서 · 사업계획서 · 사업자등록증명원 · 납세증명서 · 최근 2개년 재무제표 · 4대보험 명부 등 <span class="muted">(ZIP 제출)</span></dd></div>
@@ -1109,7 +1128,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">입주 · 공간</span>
-              <div class="badges"><span class="dday" data-due="2027-01-12">D-12</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-12">D-11</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 글로벌마케팅센터 1차 신규 입주기업 모집</h3>
             <p class="desc">서울경제진흥원(SBA)이 서울 소재 중소기업을 대상으로 글로벌마케팅센터 1차 신규 입주기업을 모집합니다(12/22 SBA 굿!레터 934호 안내).</p>
@@ -1123,15 +1142,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">지식재산</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>한국교통안전공단 미활용특허 무료나눔</h3>
-            <p class="desc">한국교통안전공단이 보유한 자동차·모빌리티 관련 미활용 특허를 국내 기업에 무상이전하는 공고(12/17 신규). 상시 접수로 표기돼 있습니다. <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">한국교통안전공단이 보유한 자동차·모빌리티 관련 미활용 특허를 국내 기업에 무상이전하는 공고(12/17 신규). 상시 접수로 표기돼 있습니다. <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 상시 접수 표기)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 마감 · 상시 접수 표기)</span></dd></div>
               <div class="row"><dt>대상</dt><dd>국내 기업 <span class="muted">(법인 · 개인사업자)</span></dd></div>
               <div class="row"><dt>이전 특허</dt><dd>자동차 · 모빌리티 관련 6건 무상이전</dd></div>
               <div class="row"><dt>조건</dt><dd>1인 최대 5건 이상 무상이전 제한 · 최소 3년 의무보유 원칙</dd></div>
@@ -1196,7 +1215,7 @@
           <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">2027년 트랙</span>
-              <div class="badges"><span class="dday" data-due="2027-01-04">D-4</span><span class="st plan">예정</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-04">D-3</span><span class="st plan">예정</span></div>
             </div>
             <h3>2027년 1월 지원사업 공고 후속 점검</h3>
             <p class="desc">12/28 09:00 정기 점검에 이어, <em>2027-01-04 09:10</em> 중진공 2027년 정책자금 접수 시작(10:00) 직전에 후속 점검을 합니다.</p>
@@ -1204,13 +1223,14 @@
               <div class="row"><dt>점검일</dt><dd>2027-01-04 09:10 <span class="muted">(월요일 · 중진공 접수 10:00 직전)</span></dd></div>
               <div class="row"><dt>대상 사업</dt><dd>2027년 중소기업 정책자금(중진공) 서울·지방 접수(01-04 10:00~01-05 17:00) · 2027 창업지원·R&amp;D 통합공고</dd></div>
               <div class="row"><dt>매칭</dt><dd>메이커스 = 도약기(3~7년) / 지니어스랩 = 초기(1년 차)</dd></div>
+              <div class="row"><dt>참고</dt><dd class="muted">K-Startup 시스템 점검(2026-12-31 18:00 ~ 2027-01-02 10:00) — 점검 종료 후 목록 재확인</dd></div>
             </dl>
           </article>
 
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · 교육</span>
-              <div class="badges"><span class="dday" data-due="2027-02-28">D-59</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-02-28">D-58</span><span class="st check">검토필요</span></div>
             </div>
             <h3>소공인 스마트제조 스마트역량교육</h3>
             <p class="desc">소상공인24에 12/10 새로 올라온 소공인 대상 스마트제조 역량교육 통합 모집. 12/14 접수를 시작해 내년 2월 말까지 진행됩니다.</p>
@@ -1226,7 +1246,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">인턴 · 인력</span>
-              <div class="badges"><span class="dday" data-due="2027-01-12">D-12</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-12">D-11</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 ICT 학점연계 프로젝트 인턴십 참여기업 모집</h3>
             <p class="desc">ICT 분야 중소·중견·스타트업이 매칭된 실습생을 4개월간 인턴으로 받도록 지원하는 사업(12/18 신규 K-Startup 공고).</p>
@@ -1293,15 +1313,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">수출 · 전시</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>2027 일본 도쿄 K-IT · AI DX 수출컨소시엄</h3>
-            <p class="desc">2027년 일본 도쿄 IT Week Spring 한국관 참가기업 모집. 디지털·AI·ICT 전 품목이 대상이라 지니어스랩 제품군으로 검토할 수 있습니다. <em>오늘(12/31)</em> 마감입니다.</p>
+            <p class="desc">2027년 일본 도쿄 IT Week Spring 한국관 참가기업 모집. 디지털·AI·ICT 전 품목이 대상이라 지니어스랩 제품군으로 검토할 수 있습니다. <em>12/31</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · D-DAY)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 마감)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>중소벤처기업부 · 한국디지털컨버전스협회</dd></div>
               <div class="row"><dt>자격</dt><dd>중소기업기본법상 중소기업 <span class="muted">(디지털 · AI · ICT 전 품목)</span></dd></div>
               <div class="row"><dt>지원 내용</dt><dd>부스 임차·장치비 <em>70%</em> · 통역비 50% · 운송비 1CBM 편도 100% · 바이어초청 상담회 70%</dd></div>
@@ -1419,7 +1439,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · AI 실증</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 협업지능 피지컬AI 현장실증 R&amp;D 프로젝트</h3>
             <p class="desc">과기정통부·캠틱종합기술원이 협업지능 피지컬AI 핵심기술을 제조현장에 적용·실증할 컨소시엄을 모집합니다(12/21 신규 공고). 단순 생산능력 확대·범용 자동화 목적의 과제는 제외됩니다.</p>
@@ -1437,7 +1457,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 바우처</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 수출지원기반활용사업 — 산업(패키지)바우처</h3>
             <p class="desc">KOTRA가 4대 전략산업(첨단제조 · K-소비재 · 서비스·디지털 · 기후·에너지) 중소·중견기업을 대상으로 수출지원 서비스 바우처를 발급하는 사업입니다(12/21 신규 공고).</p>
@@ -1455,7 +1475,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 바우처</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 수출지원기반활용사업 — 긴급대응바우처 1차</h3>
             <p class="desc">통상환경 변화로 수출 애로를 겪는 중소·중견기업에 현안대응형 바우처를 발급하는 사업입니다(12/21 신규 공고).</p>
@@ -1473,7 +1493,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">R&amp;D · 사업화</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 스케일업 기술사업화 2단계 (R&amp;D지원)</h3>
             <p class="desc">산업통상부·한국산업기술진흥원이 비상장 제조업 중소기업의 기술사업화 R&amp;D를 지원하는 2단계 공고입니다(12/21 신규).</p>
@@ -1492,7 +1512,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 브랜드</span>
-              <div class="badges"><span class="dday" data-due="2027-01-15">D-15</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 1차 서울어워드 우수제품 모집</h3>
             <p class="desc">서울경제진흥원이 서울 소재 중소기업의 해외 진출에 적합한 우수제품을 '서울어워드(Seoul Awards)'로 선정하고 글로벌 확산을 지원합니다(12/21 신규).</p>
@@ -1508,15 +1528,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">규제 · 설문</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>서울 기업 규제 발굴·개선 현황조사 설문</h3>
-            <p class="desc">서울 소재 기업이 겪는 규제를 발굴해 개선안을 마련하기 위한 현황조사 설문입니다(12/22 SBA 굿!레터 934호 안내). 12/31 23:00까지 응답할 수 있습니다. <em>오늘 23:00</em> 마감입니다.</p>
+            <p class="desc">서울 소재 기업이 겪는 규제를 발굴해 개선안을 마련하기 위한 현황조사 설문입니다(12/22 SBA 굿!레터 934호 안내). 12/31 23:00까지 응답할 수 있었습니다. <em>12/31 23:00</em> 마감됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>응답 마감</dt><dd><em>2026-12-31 23:00</em> <span class="muted">(오늘 · D-DAY)</span></dd></div>
+              <div class="row"><dt>응답 마감</dt><dd><em>2026-12-31 23:00</em> <span class="muted">(기한 경과 · 마감)</span></dd></div>
               <div class="row"><dt>대상</dt><dd>서울 소재 기업</dd></div>
               <div class="row"><dt>안내</dt><dd>서울경제진흥원(SBA) 굿!레터 934호 <span class="muted">(12/22)</span></dd></div>
               <div class="row"><dt>검토 포인트</dt><dd class="muted">사업 운영·인증 과정에서 겪은 규제·애로 사항 응답</dd></div>
@@ -1526,7 +1546,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">지식재산</span>
-              <div class="badges"><span class="dday" data-due="2027-01-20">D-20</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-20">D-19</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 K-브랜드분쟁 대응전략 지원사업 (사전신청제)</h3>
             <p class="desc">지식재산처·한국지식재산보호원이 수출 중이거나 수출 예정인 국내 중소·중견기업의 상표·디자인권 분쟁 대응을 지원합니다(12/21 신규).</p>
@@ -1544,7 +1564,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · 자동화</span>
-              <div class="badges"><span class="dday" data-due="2027-01-21">D-21</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-21">D-20</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027 제조기반기업 공정자동화 구축 지원</h3>
             <p class="desc">중기부·한국생산기술연구원이 제조 중소기업의 신규 자동화 설비 도입과 기존 설비 고도화를 지원합니다. 12/11부터 접수, 2027-01-21 마감.</p>
@@ -1561,7 +1581,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">제조 · 로봇</span>
-              <div class="badges"><span class="dday" data-due="2027-01-21">D-21</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-21">D-20</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027 로봇활용 제조혁신 지원사업</h3>
             <p class="desc">중기부·한국로봇산업진흥원이 로봇 도입으로 공정을 혁신하려는 제조기업을 지원합니다. 12/11부터 접수, 2027-01-21 마감.</p>
@@ -1577,7 +1597,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">R&amp;D · 통합공고</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 중소기업 기술개발(R&amp;D) 지원사업 통합 공고</h3>
             <p class="desc">중소벤처기업부·중소기업기술정보진흥원이 2027년 중소기업 기술개발 지원사업 시행계획을 통합 공고했습니다(12/23 신규). 중소기업기술혁신개발, 개방협력형 기술개발, 산학연협동프로그램(K-ILP), 투자연계 기술개발 등 세부 사업은 개별 공고에서 접수합니다.</p>
@@ -1596,7 +1616,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">R&amp;D · 통합공고</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 산업기술혁신사업 통합 시행계획</h3>
             <p class="desc">산업통상부·한국산업기술기획평가원(KEIT)이 2027년 산업기술혁신사업의 사업별 지원계획을 통합 공고했습니다(12/23 신규). HVDC 해저케이블, AI·로봇 기반 제조자동화, AIDC 소부장·클라우드 기술개발 등이 포함됩니다.</p>
@@ -1613,7 +1633,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">창업 · 통합공고</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 중앙부처 · 지방정부 창업지원사업 통합공고</h3>
             <p class="desc">중소벤처기업부·창업진흥원이 2027년 중앙부처·지방정부 창업지원사업을 통합 공고했습니다(12/23 신규, K-Startup 180009 · 공고 제2026-693호). 개별 사업의 신청 대상·제외 대상·신청 방법은 각 모집 공고문을 따릅니다.</p>
@@ -1630,7 +1650,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">R&amp;D · 도로교통</span>
-              <div class="badges"><span class="dday" data-due="2027-01-11">D-11</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-11">D-10</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 1차 한국도로공사 중소기업 기술개발 지원사업</h3>
             <p class="desc">한국도로공사가 도로·교통 분야 기술발전과 중소기업 혁신성장을 위해 2027년 1차 중소기업 기술개발 지원사업을 공고했습니다(12/23 신규). 과제당 최대 2년, 12억 원 이내(연간 약 6억 원 이내)를 지원합니다.</p>
@@ -1648,7 +1668,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 재창업</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 희망리턴패키지 재기사업화 — 홈플러스 피해 소상공인</h3>
             <p class="desc">소상공인시장진흥공단의 '2027년도 희망리턴패키지 재기사업화' 홈플러스 피해 소상공인 지원 모집입니다. 소상공인24 목록에서 접수 마감이 <em>2027-01-08 17:00</em>으로 연장된 것으로 표시됩니다(12/23 기준).</p>
@@ -1704,7 +1724,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 전시</span>
-              <div class="badges"><span class="dday" data-due="2027-01-03">D-3</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-03">D-2</span><span class="st check">검토필요</span></div>
             </div>
             <h3>[서울] 2027년 4YFN 연계 IR 참여기업 모집</h3>
             <p class="desc">서울투자진흥재단이 스페인 바르셀로나 '4YFN 2027' 전시 부스 참가와 IR 피칭을 지원할 서울 소재 AI·딥테크 스타트업을 모집합니다(12/24 신규).</p>
@@ -1722,7 +1742,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 취업지원</span>
-              <div class="badges"><span class="dday" data-due="2027-01-06">D-6</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-06">D-5</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 희망리턴패키지 특화취업지원 — 심화 교육기관 모집</h3>
             <p class="desc">소상공인시장진흥공단이 2027년 희망리턴패키지 특화취업지원의 심화 교육을 운영할 교육기관을 모집합니다(12/24 신규 · 소상공인24 신청가능). 수행기관 대상 공고입니다.</p>
@@ -1738,7 +1758,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">창업 · 멘토기관</span>
-              <div class="badges"><span class="dday" data-due="2027-01-14">D-14</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-14">D-13</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 「모두의 창업 프로젝트」 멘토기관 모집 (수정공고)</h3>
             <p class="desc">창업진흥원이 2027년 「모두의 창업 프로젝트」 멘토기관을 모집하는 수정공고입니다(12/24 신규 · K-Startup 180030 · 공고 제2026-696호). 12/17 공고의 수정공고로 접수 마감은 <em>2027-01-14 16:00</em>입니다.</p>
@@ -1753,15 +1773,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">제조 · AI 실증</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>온디바이스 AI 기반 자율제조 애로기술 지원 (한국로봇융합연구원)</h3>
-            <p class="desc">산업통상부·한국로봇융합연구원이 '제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업'의 기업지원 프로그램으로 첨단소재부품산업 관련 중소·중견기업의 현장 애로기술을 지원합니다. 공고상 <em>상시 접수</em>로 표기돼 있으며 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">산업통상부·한국로봇융합연구원이 '제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업'의 기업지원 프로그램으로 첨단소재부품산업 관련 중소·중견기업의 현장 애로기술을 지원합니다. 공고상 <em>상시 접수</em>로 표기돼 있으며 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 목록 표기 · 상시 접수)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 목록 표기 · 상시 접수)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>산업통상부 · 한국로봇융합연구원</dd></div>
               <div class="row"><dt>대상</dt><dd>첨단소재부품산업(지능형로봇 · 첨단제조장비 · <em>전장시스템</em> · 정밀 소재·부품 등) 관련 중소·중견기업</dd></div>
               <div class="row"><dt>지원</dt><dd><em>애로기술 지원 500만 원 이내</em> — 온디바이스 AI 현장 적용 애로기술 진단 · 맞춤형 기술지도</dd></div>
@@ -1771,15 +1791,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">지식재산 · 특허</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>미활용 특허 무료 · 소액 나눔 (한국발명진흥회 · 2,925건)</h3>
-            <p class="desc">지식재산처·한국발명진흥회가 공공기관이 보유한 미활용 특허·실용신안을 국내 기업에 무료 또는 소액으로 이전하는 2026년 3분기 공고입니다. 대상 특허 목록이 <em>2,925건</em>이며 공고상 <em>상시 접수</em>, 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">지식재산처·한국발명진흥회가 공공기관이 보유한 미활용 특허·실용신안을 국내 기업에 무료 또는 소액으로 이전하는 2026년 3분기 공고입니다. 대상 특허 목록이 <em>2,925건</em>이며 공고상 <em>상시 접수</em>, 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 목록 표기 · 상시 접수)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 목록 표기 · 상시 접수)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>지식재산처 · 한국발명진흥회</dd></div>
               <div class="row"><dt>대상</dt><dd>국내 사용 목적의 국내 기업 <span class="muted">(법인 · 개인사업자)</span></dd></div>
               <div class="row"><dt>대상 특허</dt><dd>공공기관 보유 미활용 특허 · 실용신안 <em>2,925건</em> <span class="muted">(목록 엑셀 제공)</span></dd></div>
@@ -1790,15 +1810,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">소상공인 · 디지털전환</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>[서울] 중장년 소상공인 디지털 전환지원 (하반기)</h3>
-            <p class="desc">서울시·서울신용보증재단이 만 40세 이상 서울 소상공인의 디지털 전환을 돕는 2026년 하반기 사업입니다. 디지털 전환 교육·컨설팅·비용·사후관리를 지원하며 <em>예산 소진 시까지</em> 접수하고, 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">서울시·서울신용보증재단이 만 40세 이상 서울 소상공인의 디지털 전환을 돕는 2026년 하반기 사업입니다. 디지털 전환 교육·컨설팅·비용·사후관리를 지원하며 <em>예산 소진 시까지</em> 접수하고, 목록 마감은 <em>12/31</em>입니다(12/31 상세 확보). <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>서울특별시 · 서울신용보증재단</dd></div>
               <div class="row"><dt>대상</dt><dd><em>만 40세 이상</em> · 사업장 소재지 서울시 · 개업일 2025-07-01 이전</dd></div>
               <div class="row"><dt>지원</dt><dd>디지털 전환 교육 · 컨설팅 · <em>비용</em> · 사후관리</dd></div>
@@ -1808,15 +1828,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">창업 · 법률</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>2026년 스타트업 법률지원사업 참여기업 모집 (수정 공고)</h3>
-            <p class="desc">중기부·창업진흥원이 기술창업기반 예비창업자·창업기업에 온라인 법률상담을 지원하는 사업입니다. 기업별 최대 <em>300만 원</em>(건별 최대 100만 원) 범위에서 국내·해외 법률 상담을 지원하며 <em>예산 소진 시까지</em> 접수합니다(12/31 상세 확보). <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">중기부·창업진흥원이 기술창업기반 예비창업자·창업기업에 온라인 법률상담을 지원하는 사업입니다. 기업별 최대 <em>300만 원</em>(건별 최대 100만 원) 범위에서 국내·해외 법률 상담을 지원하며 <em>예산 소진 시까지</em> 접수합니다(12/31 상세 확보). <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>중소벤처기업부 · 창업진흥원</dd></div>
               <div class="row"><dt>대상</dt><dd>기술창업기반 예비창업자 · 창업기업</dd></div>
               <div class="row"><dt>지원</dt><dd>온라인 법률상담 <em>기업별 최대 300만 원</em> · 건별 최대 100만 원 — 국내 · 해외 법률</dd></div>
@@ -1826,15 +1846,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">수출 · 물류</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>[서울] 중동상황 대응 수출위기 극복 물류지원금 추가 모집</h3>
-            <p class="desc">서울시·서울경제진흥원이 중동상황에 따른 수출 애로를 겪는 서울 소재 수출 중소기업에 국제운송비·부대비용을 지원하는 추가 모집 공고입니다. 기업당 최대 <em>3,000만 원</em>까지이며 <em>예산 소진 시까지</em> 접수합니다(12/31 상세 확보). <em>오늘(12/31)</em>이 목록 마감일입니다.</p>
+            <p class="desc">서울시·서울경제진흥원이 중동상황에 따른 수출 애로를 겪는 서울 소재 수출 중소기업에 국제운송비·부대비용을 지원하는 추가 모집 공고입니다. 기업당 최대 <em>3,000만 원</em>까지이며 <em>예산 소진 시까지</em> 접수합니다(12/31 상세 확보). <em>12/31</em>이 목록 마감일이었습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
+              <div class="row"><dt>신청 마감</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 목록 표기 · 예산 소진 시까지)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>서울특별시 · 서울경제진흥원</dd></div>
               <div class="row"><dt>대상</dt><dd>서울 소재 수출 중소기업 <span class="muted">(지방세 납세의무)</span></dd></div>
               <div class="row"><dt>조건</dt><dd>인코텀즈 C조건(CFR·CIF·CPT·CIP) · D조건(DAP·DPU·DDP)</dd></div>
@@ -1848,7 +1868,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 매장</span>
-              <div class="badges"><span class="dday" data-due="2027-01-08">D-8</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-08">D-7</span><span class="st check">검토필요</span></div>
             </div>
             <h3>스마트상점 기술보급사업 S/W형 가맹점 자격 확인</h3>
             <p class="desc">소상공인24에 새로 <em>신청가능</em>으로 올라온 소상공인시장진흥공단 공고입니다(12/29 신청가능 목록 추가). 스마트상점 기술보급사업 S/W형 가맹점 자격 확인 건으로, 12/24 마감된 가맹점 모집 공고와는 별개로 접수 중입니다.</p>
@@ -1864,7 +1884,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">인력 · 일자리</span>
-              <div class="badges"><span class="dday" data-due="2027-01-15">D-15</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
             </div>
             <h3>[서울·경기·인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집</h3>
             <p class="desc">서울시 거주 미취업 청년 구직자에게 30일 무료 실무교육을 거쳐 기업 인턴십을 연계하는 사업입니다(12/28 신규 · 기업마당 128562). 서울시·경기도 채용을 희망하는 기업체가 대상입니다.</p>
@@ -1881,7 +1901,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">창업 · 제조</span>
-              <div class="badges"><span class="dday" data-due="2027-01-05">D-5</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-05">D-4</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집</h3>
             <p class="desc">(재)울산테크노파크가 2027년 지역 제조창업허브 협업기관으로 참여할 제조 전문기업을 모집합니다(12/28 신규 · K-Startup 180033).</p>
@@ -1897,7 +1917,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 통합공고</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 중소벤처기업부 소상공인 지원사업 통합 공고</h3>
             <p class="desc">중기부·소상공인시장진흥공단이 2027년 소상공인 지원사업을 통합 공고했습니다(12/29 신규 · 기업마당 128568). 예비창업자·소상공인·소공인·폐업 소상공인이 대상이며, 세부사업별 신청기간·자격은 <em>개별 공고</em>를 따릅니다(상세 신청기간 '추후 공지').</p>
@@ -1914,7 +1934,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">인증 · 산업융합</span>
-              <div class="badges"><span class="dday" data-due="2027-01-22">D-22</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-22">D-21</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 산업융합 신제품 적합성 인증(융합특례인증) 신청 기업 모집</h3>
             <p class="desc">산업통상부·국가기술표준원이 산업융합 촉진법 제11~16조에 따른 융합특례인증 신청 기업을 모집합니다(12/29 신규 · K-Startup 180034 · 기업마당 128584). 융합 신제품 중 시제품 이상 개발이 완료된 제품이 대상이며 <em>최대 4개 제품</em>을 선정합니다.</p>
@@ -1931,7 +1951,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 바우처</span>
-              <div class="badges"><span class="dday" data-due="2027-01-15">D-15</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 1차 수출지원기반활용사업 (수출성장패키지 · 수출바우처)</h3>
             <p class="desc">중기부·중진공이 2027년 수출지원기반활용사업(수출성장패키지) 참여기업 1차 모집을 시작했습니다(12/29 신규 · 기업마당 128582). 디자인·홍보·전시회·해외인증 등 마케팅 서비스를 <em>수출바우처</em>로 활용하도록 지원합니다.</p>
@@ -1948,7 +1968,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">수출 · 성장</span>
-              <div class="badges"><span class="dday" data-due="2027-01-15">D-15</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 글로벌 강소기업 1,000+ 프로젝트 참여기업 모집</h3>
             <p class="desc">중기부·중진공이 수출 선도기업 육성을 위한 글로벌 강소기업 1,000+ 프로젝트 참여기업을 모집합니다(12/29 신규 · 기업마당 128583). '26년 수출실적 10만 불 이상 수출 중소기업이 대상이며, 실적 구간별로 유망·성장·강소·강소+로 나뉩니다.</p>
@@ -1965,7 +1985,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">홍보 · 판매</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>조선일보 연계 중소기업 홍보·판매 지원 (판판대로)</h3>
             <p class="desc">언론사와 협업해 중소기업·소상공인 제품의 홍보와 판매를 지원하는 판판대로 사업입니다. 접수·사업기간 종료일이 <em>2026-12-31 → 2027-12-31</em>로 연장돼 계속 접수 중입니다(12/29 판판대로 목록 변경).</p>
@@ -1983,30 +2003,30 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 보험료</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 소상공인 고용보험료 지원사업 공고</h3>
-            <p class="desc">중기부·소상공인시장진흥공단이 2027년 소상공인 고용보험료 지원사업을 공고했습니다(12/30 신규 · 기업마당 128605 · 소상공인24 #/pbanc/890 · 공고 제2026-710호). 자영업자 고용보험에 가입한 소상공인(사업주)이 납부한 보험료의 <em>50~80%를 최대 5년(60개월)</em>까지 지원(환급)합니다.</p>
+            <p class="desc">중기부·소상공인시장진흥공단이 2027년 소상공인 고용보험료 지원사업을 공고했습니다(12/30 신규 · 기업마당 128605 · 소상공인24 #/pbanc/890 · 공고 제2026-710호). 자영업자 고용보험에 가입한 소상공인(사업주)이 납부한 보험료의 <em>50~80%를 최대 5년(60개월)</em>까지 지원(환급)합니다. <em>2027-01-01 00:00부터 소상공인24에서 신청가능으로 전환</em>됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 기간</dt><dd>2027-01-01 ~ <em>예산 소진 시까지</em> <span class="muted">(소상공인24 접수 2027-01-01 00:00~2027-12-31 00:00 · 신청예정)</span></dd></div>
+              <div class="row"><dt>신청 기간</dt><dd>2027-01-01 ~ <em>예산 소진 시까지</em> <span class="muted">(소상공인24 접수 2027-01-01 00:00~2027-12-31 00:00 · 01-01 신청가능 전환)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>중소벤처기업부 · 소상공인시장진흥공단</dd></div>
               <div class="row"><dt>대상</dt><dd>자영업자 고용보험에 가입한 소상공인(사업주)</dd></div>
               <div class="row"><dt>지원</dt><dd><em>납부 보험료의 50~80%</em> · 최대 5년(60개월) 지원(환급)</dd></div>
               <div class="row"><dt>신청</dt><dd>신규 가입자 — 근로복지공단 고용·산재보험 토탈서비스 / 기존 가입자 — 소상공인24 <span class="muted">(온라인)</span></dd></div>
               <div class="row"><dt>문의</dt><dd>1357 · 근로복지공단 1588-0075 · 소상공인24 1533-0100</dd></div>
-              <div class="row"><dt>검토 포인트</dt><dd class="muted">지니어스 메이커스(소상공인) 자영업자 고용보험 가입 여부 · 1/1 접수 시작</dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">지니어스 메이커스(소상공인) 자영업자 고용보험 가입 여부 · 01-01 신청가능 전환</dd></div>
             </dl>
           </article>
 
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">소상공인 · 정책자금</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고</h3>
-            <p class="desc">중기부·소상공인시장진흥공단이 2027년 소상공인 정책자금 융자사업을 공고했습니다(12/30 신규 · 기업마당 128599 · 공고 제2026-705호). 성장촉진·경영안정·위기대응 자금과 이차보전을 지원하며, 공단 정책자금 대출잔액과 신규 대출예정액을 합산해 기업당 <em>운전자금 5억 원 이내</em>로 융자합니다.</p>
+            <p class="desc">중기부·소상공인시장진흥공단이 2027년 소상공인 정책자금 융자사업을 공고했습니다(12/30 신규 · 기업마당 128599 · 공고 제2026-705호). 성장촉진·경영안정·위기대응 자금과 이차보전을 지원하며, 공단 정책자금 대출잔액과 신규 대출예정액을 합산해 기업당 <em>운전자금 5억 원 이내</em>로 융자합니다. <em>2027-01-04</em> 접수 시작 예정입니다.</p>
             <dl class="rows">
-              <div class="row"><dt>신청 기간</dt><dd>2027-01-04 ~ <em>2027-12-31</em> <span class="muted">(목록 표기 · 상세는 세부사업별 상이)</span></dd></div>
+              <div class="row"><dt>신청 기간</dt><dd>2027-01-04 ~ <em>2027-12-31</em> <span class="muted">(01-04 접수 시작 예정 · 상세는 세부사업별 상이)</span></dd></div>
               <div class="row"><dt>주관 · 수행</dt><dd>중소벤처기업부 · 소상공인시장진흥공단</dd></div>
               <div class="row"><dt>대상</dt><dd>「소상공인기본법」 제2조·시행령 제3조의 소상공인</dd></div>
               <div class="row"><dt>내용</dt><dd>성장촉진자금 · 경영안정자금(신용취약 소상공인자금 · 재도전특별자금 · 대환대출) · 위기대응자금(재해자금 · 일시적경영애로자금) · 소상공인 이차보전</dd></div>
@@ -2020,7 +2040,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">R&amp;D · 개방협력</span>
-              <div class="badges"><span class="dday" data-due="2027-02-15">D-46</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-02-15">D-45</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 상반기 개방협력형기술개발(R&amp;D) 사업 (기술이전사업화 · 구매연계·상생협력)</h3>
             <p class="desc">중기부·중소기업기술정보진흥원이 2027년 상반기 개방협력형기술개발(R&amp;D) 사업 시행계획을 공고했습니다(12/30 신규 · 기업마당 128603 · 공고 제2026-699호). 연구개발비의 <em>75% 이내</em>를 지원하며, 기술이전사업화(TRL점프업)와 구매연계·상생협력 트랙이 있습니다.</p>
@@ -2038,7 +2058,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">기술 · 거래</span>
-              <div class="badges"><span class="dday" data-due="2027-01-22">D-22</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-22">D-21</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 중소기업 기술거래 기반조성사업 시행계획 공고</h3>
             <p class="desc">중기부·기술보증기금이 2027년 중소기업 기술거래 기반조성사업 시행계획을 공고했습니다(12/30 신규 · 기업마당 128607). 기술거래 서포터즈, 공급기술 DB 고도화, 혁신중개 촉진, 유휴특허 기술활용 촉진 등을 지원하며 <em>신청 방법은 추후 공지</em>입니다.</p>
@@ -2056,7 +2076,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">판로 · 오프라인</span>
-              <div class="badges"><span class="dday" data-due="2027-01-24">D-24</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-24">D-23</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027 소담상회 with LOTTE ON (판판대로)</h3>
             <p class="desc">롯데온과 함께 소상공인 제품의 오프라인 체험·판매 공간과 온라인몰을 연계해 O2O 판매를 지원하는 판판대로 사업입니다(12/30 신규 · 판판대로 목록).</p>
@@ -2074,7 +2094,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">판로 · 오프라인</span>
-              <div class="badges"><span class="dday" data-due="2027-12-31">D-365</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027 소담상회 with 무신사 (판판대로)</h3>
             <p class="desc">무신사와 함께 소상공인 제품의 오프라인 체험·판매 공간과 온라인몰을 연계해 O2O 판매를 지원하는 판판대로 사업입니다(12/30 신규 · 판판대로 목록 · 접수 2027-12-31까지).</p>
@@ -2092,7 +2112,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">글로벌 · 액셀러레이팅</span>
-              <div class="badges"><span class="dday" data-due="2027-01-26">D-26</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-26">D-25</span><span class="st check">검토필요</span></div>
             </div>
             <h3>2027년 투자연계형 글로벌 액셀러레이팅(GMEP) 주관기관 모집</h3>
             <p class="desc">중기부·창업진흥원이 국내 창업기업의 해외 투자유치와 글로벌 스케일업을 지원할 「투자연계형 글로벌 액셀러레이팅(GMEP)」 주관기관을 모집합니다(12/30 신규 · K-Startup 180048 · 공고 제2026-711호).</p>
@@ -2104,6 +2124,91 @@
               <div class="row"><dt>선정 절차</dt><dd>요건검토 · 서류평가 · 발표평가</dd></div>
               <div class="row"><dt>접수</dt><dd>온라인 접수 · 문의 02-2039-1652 / 02-2039-1686</dd></div>
               <div class="row"><dt>검토 포인트</dt><dd class="muted">참여기업이 아닌 주관기관 모집 공고 — 지니어스랩이 수행·협력기관으로 참여할 여지 확인</dd></div>
+            </dl>
+          </article>
+
+
+          <article class="card" data-status="check">
+            <div class="card-top">
+              <span class="cat">R&amp;D · 사업화</span>
+              <div class="badges"><span class="dday" data-due="2027-01-22">D-21</span><span class="st check">검토필요</span></div>
+            </div>
+            <h3>2027년 5극3특 성장엔진 사업화 지원사업 7개 권역 통합 신규과제 모집 수정 공고</h3>
+            <p class="desc">중기부·중소기업기술정보진흥원이 2027년 5극3특 성장엔진 사업화 지원사업 7개 권역 통합 신규과제 모집 수정 공고를 냈습니다(12/31 신규 · 기업마당 128642 · 기존 128493 공고 대체). 12/21 공고(제2026-682호)의 FAQ·서식을 보완한 수정공고이며, 지역주력산업 분야 공동 사업화 역량을 갖춘 중소기업 2개사 이상 컨소시엄이 대상입니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>신청 기간</dt><dd>2027-01-11 ~ <em>2027-01-22</em></dd></div>
+              <div class="row"><dt>주관 · 수행</dt><dd>중소벤처기업부 · 중소기업기술정보진흥원</dd></div>
+              <div class="row"><dt>대상</dt><dd>지역주력산업 분야 공동 사업화 역량을 갖춘 <em>중소기업 2개사 이상 컨소시엄</em> <span class="muted">(중견·대기업, 대학·연구기관 등 참여 가능)</span></dd></div>
+              <div class="row"><dt>지원</dt><dd>권역별 RFP 과제 사업화 비용 — 컨소시엄당 <em>최대 5억 원/연</em> <span class="muted">(최대 2년 10억 원 이내)</span></dd></div>
+              <div class="row"><dt>신청</dt><dd>중소기업기술개발사업 종합관리시스템 <span class="muted">(온라인)</span></dd></div>
+              <div class="row"><dt>비고</dt><dd>2026-12-21 공고(제2026-682호) 수정공고 — FAQ·서식 보완 · 기존 128493 공고 대체</dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">7개 권역 중 해당 권역 RFP 과제 · 컨소시엄 구성 가능성 확인</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="check">
+            <div class="card-top">
+              <span class="cat">기술 · 기후테크</span>
+              <div class="badges"><span class="dday" data-due="2027-02-01">D-31</span><span class="st check">검토필요</span></div>
+            </div>
+            <h3>2027년 미래환경기업 육성 지원사업(기후테크) 추진계획 공고</h3>
+            <p class="desc">지식재산처·한국환경산업기술원이 2027년 미래환경기업 육성 지원사업(기후테크) 추진계획을 공고했습니다(12/31 신규 · 기업마당 128633). 녹색산업·기후테크 분야 예비창업자·창업기업·중소·중견기업·클러스터 입주기업이 대상이며 2027-02-01 16:00까지 접수합니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>신청 기간</dt><dd>2027-01-18 ~ <em>2027-02-01 16:00</em></dd></div>
+              <div class="row"><dt>주관 · 수행</dt><dd>지식재산처 · 한국환경산업기술원</dd></div>
+              <div class="row"><dt>대상</dt><dd>예비창업자 · 창업기업 · 중소기업 · 중견기업 · 클러스터 입주기업 <span class="muted">(트랙별 상이)</span></dd></div>
+              <div class="row"><dt>신청</dt><dd>에코스퀘어(씨앗·도약·확장·특화) / 녹색융합클러스터 <span class="muted">(특화-녹색융합 클러스터 기술혁신)</span></dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">기후테크 트랙 중 전장·센서·IoT 제품군 해당 여부 확인</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="check">
+            <div class="card-top">
+              <span class="cat">소부장 · 으뜸기업</span>
+              <div class="badges"><span class="dday" data-due="2027-02-18">D-48</span><span class="st check">검토필요</span></div>
+            </div>
+            <h3>2027년 소재·부품·장비 으뜸기업 7기 선정계획 공고</h3>
+            <p class="desc">산업통상부·한국산업기술기획평가원이 2027년 소재·부품·장비 으뜸기업 7기 선정계획을 공고했습니다(12/31 신규 · 기업마당 128629). 소부장 핵심전략기술 관련 국내 연구·생산 기반을 갖춘 대·중견·중소기업이 대상이며, 으뜸기업 5년 지정과 R&amp;D·사업화·융자·해외진출 연계 프로그램을 지원합니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>신청 기간</dt><dd>2026-11-17 ~ <em>2027-02-18</em> <span class="muted">(목록 표기 · 상세는 세부사업별 상이)</span></dd></div>
+              <div class="row"><dt>주관 · 수행</dt><dd>산업통상부 · 한국산업기술기획평가원</dd></div>
+              <div class="row"><dt>대상</dt><dd>소부장 핵심전략기술 관련 국내 연구·생산 기반을 갖춘 소부장 대·중견·중소기업</dd></div>
+              <div class="row"><dt>지원</dt><dd><em>으뜸기업 5년 지정</em> · R&amp;D · 사업화 · 융자 · 해외진출 · 연계 프로그램</dd></div>
+              <div class="row"><dt>신청</dt><dd>온라인 (소부장넷)</dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">전장·센서 제품군의 소부장 핵심전략기술 해당 여부 확인</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="check">
+            <div class="card-top">
+              <span class="cat">인력 · 고용장려금</span>
+              <div class="badges"><span class="dday" data-due="2027-12-31">D-364</span><span class="st check">검토필요</span></div>
+            </div>
+            <h3>2027년 고용창출장려금 및 고용안정장려금 사업 공고</h3>
+            <p class="desc">고용노동부가 2027년 고용창출장려금 및 고용안정장려금 사업을 공고했습니다(12/31 신규 · 기업마당 128626). 우선지원 대상기업·중견기업의 사업주 등이 대상이며 2027-01-01부터 연중 접수합니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>신청 기간</dt><dd>2027-01-01 ~ <em>2027-12-31</em></dd></div>
+              <div class="row"><dt>주관</dt><dd>고용노동부 <span class="muted">(직접수행)</span></dd></div>
+              <div class="row"><dt>대상</dt><dd>우선지원 대상기업 또는 중견기업의 사업주 등 <span class="muted">(지원유형별 상이)</span></dd></div>
+              <div class="row"><dt>지원</dt><dd>공모형(일·가정 양립 환경개선, 정규직 전환, 워라밸일자리 장려금(워라밸+4.5)) · 요건형(워라밸일자리 장려금(소정근로시간단축제), 출산육아기 고용안정장려금, 고용촉진장려금)</dd></div>
+              <div class="row"><dt>신청</dt><dd>온라인(고용24) 또는 사업장 관할 고용센터</dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">인력 채용 시 활용 가능한 지원유형 확인</dd></div>
+            </dl>
+          </article>
+
+          <article class="card" data-status="check">
+            <div class="card-top">
+              <span class="cat">소상공인 · 창업</span>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
+            </div>
+            <h3>「모두의 창업 프로젝트」 2기 등록 공고 (2R 진출자 대상)</h3>
+            <p class="desc">소상공인시장진흥공단 소상공인24에 (2R 진출자 대상) 「모두의 창업 프로젝트」 2기 등록 공고가 <em>2027-01-15 00:00</em>까지 신청가능으로 다시 표시되고 있습니다(12/31 00:00 만료로 신청마감 전환됐다가 01-01 재표시 · 소상공인24 #/pbanc/862). 모두의창업 로컬트랙 2차 2R 선정자 대상 전자협약 진행용 임시 공고로 <em>선정자만 해당</em>합니다.</p>
+            <dl class="rows">
+              <div class="row"><dt>접수 기간</dt><dd>2026-12-17 00:00 ~ <em>2027-01-15 00:00</em> <span class="muted">(소상공인24 표시 · 01-01 신청가능 재표시)</span></dd></div>
+              <div class="row"><dt>주관</dt><dd>소상공인시장진흥공단</dd></div>
+              <div class="row"><dt>모집 유형</dt><dd>예비창업자 <span class="muted">(신사업창업사관학교-로컬트랙)</span></dd></div>
+              <div class="row"><dt>대상</dt><dd>모두의창업 로컬트랙 2차 2R 선정자 — 전자협약 진행용 임시 공고 <span class="muted">(선정자만 해당)</span></dd></div>
+              <div class="row"><dt>검토 포인트</dt><dd class="muted">선정자 대상 협약 등록 공고 — 해당 없으면 무관</dd></div>
             </dl>
           </article>
 
@@ -2191,15 +2296,15 @@
             </dl>
           </article>
 
-          <article class="card" data-status="urgent">
+          <article class="card" data-status="plan">
             <div class="card-top">
               <span class="cat">인프라</span>
-              <div class="badges"><span class="dday" data-due="2026-12-31">D-DAY</span><span class="st urgent">마감임박</span></div>
+              <div class="badges"><span class="dday" data-due="2026-12-31">기한 경과</span><span class="st plan">마감</span></div>
             </div>
             <h3>MQTT 클라우드 이전 (HiveMQ 종료)</h3>
-            <p class="desc">현재 쓰는 HiveMQ Cloud Serverless가 2026-12-31 서비스 종료됩니다. 12/10 점검에서 지금은 공개 테스트 브로커로 붙어 있는 것을 확인했고, 상용 제품에는 무료 한도가 큰 EMQX Cloud Serverless를 대안으로 잡았습니다. <em>오늘(12/31)</em> 서비스가 종료됩니다.</p>
+            <p class="desc">현재 쓰는 HiveMQ Cloud Serverless가 2026-12-31 서비스 종료됩니다. 12/10 점검에서 지금은 공개 테스트 브로커로 붙어 있는 것을 확인했고, 상용 제품에는 무료 한도가 큰 EMQX Cloud Serverless를 대안으로 잡았습니다. <em>12/31</em> 서비스가 종료됐습니다.</p>
             <dl class="rows">
-              <div class="row"><dt>서비스 종료</dt><dd><em>2026-12-31</em> <span class="muted">(오늘 · D-DAY)</span></dd></div>
+              <div class="row"><dt>서비스 종료</dt><dd><em>2026-12-31</em> <span class="muted">(기한 경과 · 서비스 종료)</span></dd></div>
               <div class="row"><dt>점검</dt><dd><em>2026-12-10 완료</em> <span class="muted">(공개 브로커 사용 확인)</span></dd></div>
               <div class="row"><dt>이전 대상</dt><dd>펌웨어 접속 설정 · 토픽 구조 · 인증서</dd></div>
               <div class="row"><dt>우선 후보</dt><dd>EMQX Cloud Serverless <span class="muted">(월 100만 세션분 · 1GB 무료)</span></dd></div>
@@ -2210,7 +2315,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">라이선스 · CAD</span>
-              <div class="badges"><span class="dday" data-due="2027-01-27">D-27</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-27">D-26</span><span class="st check">검토필요</span></div>
             </div>
             <h3>Autodesk Fusion 상업용 전환 (Startup 종료)</h3>
             <p class="desc">지금 쓰는 Fusion Startup 라이선스가 2027-06-04 종료되고 이후에는 갱신할 수 없습니다. <em>2027-01-27까지</em> 상업용 연간 구독을 사면 01-28 개편 뒤 Professional 기능과 두 차례 갱신 가격 보호를 받습니다.</p>
@@ -2244,7 +2349,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">도메인 · DNS</span>
-              <div class="badges"><span class="dday" data-due="2027-01-15">D-15</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-15">D-14</span><span class="st check">검토필요</span></div>
             </div>
             <h3>호스팅케이알 기본 네임서버 DNS 무료 종료 대응 (Cloudflare 이전)</h3>
             <p class="desc">호스팅케이알 기본 네임서버의 일반 DNS 레코드(A·CNAME·MX·TXT 등) 무료 제공이 종료됩니다. <em>2027-01-15 23:59</em>까지 유료 프리미엄 DNS로 전환하거나 무료 타사 네임서버(Cloudflare 등)로 이전해야 하며, 조치하지 않으면 웹 접속과 메일 수·발신이 중단될 수 있습니다(2027-01-16부터 순차 중단·삭제, 삭제 후 복구 불가).</p>
@@ -2264,7 +2369,7 @@
           <article class="card" data-status="check">
             <div class="card-top">
               <span class="cat">플랫폼 · 정책</span>
-              <div class="badges"><span class="dday" data-due="2027-01-24">D-24</span><span class="st check">검토필요</span></div>
+              <div class="badges"><span class="dday" data-due="2027-01-24">D-23</span><span class="st check">검토필요</span></div>
             </div>
             <h3>카카오톡 봇 API — 신규 제휴 신청 중단 · 봇스튜디오 이관</h3>
             <p class="desc">카카오디벨로퍼스가 <em>2027-01-24 00:00</em>부터 카카오톡 봇 API 신규 제휴 신청을 중단하고 제공처를 새 봇스튜디오로 변경합니다(12/24 안내). 이용 중인 서비스는 제공처 변경 전까지 지금처럼 이용할 수 있고 별도 조치는 없습니다.</p>
@@ -2404,112 +2509,119 @@
             <span class="d">12.31</span>
             <div>
               <p>매월 말일 · 사무실 월세·관리비 송금 &amp; 거래처 전자세금계산서 발행</p>
-              <div class="meta"><span class="tag">정례 · 매월</span><span class="dday" data-due="2026-12-31">D-DAY</span></div>
+              <div class="meta"><span class="tag">정례 · 매월</span><span class="dday" data-due="2026-12-31">기한 경과</span></div>
             </div>
           </li>
           <li>
             <span class="d">12.31</span>
             <div>
-              <p>HiveMQ Cloud Serverless 종료 · 서울창업성장센터·한전KDN 이음밸리 입주 모집 · 미활용특허 무료나눔(한국교통안전공단·한국발명진흥회 2,925건) · K-IT·AI DX 수출컨소시엄 · 우리동네 크라우드펀딩 · 서비스 BM 해외진출 · 소상공인 경영안정 바우처 마감 <span class="tag">(18:00 · 소상공인24 목록은 12/18 마감 표기)</span> · 서울 기업 규제 발굴·개선 설문 마감 <span class="tag">(23:00)</span> · Microsoft Copilot 환경 변경 로그인 기한 <span class="tag">(기존 기록 유지)</span></p>
-              <div class="meta"><span class="tag">인프라 · 지원사업</span><span class="dday" data-due="2026-12-31">D-DAY</span></div>
+              <p>HiveMQ Cloud Serverless 종료 · 서울창업성장센터·한전KDN 이음밸리 입주 모집 · 미활용특허 무료나눔(한국교통안전공단·한국발명진흥회 2,925건) · K-IT·AI DX 수출컨소시엄 · 우리동네 크라우드펀딩 · 서비스 BM 해외진출 · 소상공인 경영안정 바우처 마감 <span class="tag">(18:00 · 기한 경과 · 추가 연장 없음)</span> · 서울 기업 규제 발굴·개선 설문 마감 <span class="tag">(23:00)</span> · Microsoft Copilot 환경 변경 로그인 기한 <span class="tag">(기존 기록 유지)</span></p>
+              <div class="meta"><span class="tag">인프라 · 지원사업</span><span class="dday" data-due="2026-12-31">기한 경과</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="d">01.01</span>
+            <div>
+              <p>2027년 소상공인 고용보험료 지원사업(128605) 접수 시작 <span class="tag">(소상공인24 신청가능 전환)</span> · K-Startup 시스템 점검(~01-02 10:00)</p>
+              <div class="meta"><span class="tag">지원사업 · 인프라</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.03</span>
             <div>
               <p>[서울] 2027년 4YFN 연계 IR 참여기업 모집 마감</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-03">D-3</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-03">D-2</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.04</span>
             <div>
               <p>2027년 1월 지원사업 공고 후속 점검 <span class="tag">(09:10)</span> · 중진공 2027년 정책자금 접수 시작 <span class="tag">(10:00)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-04">D-4</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-04">D-3</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.06</span>
             <div>
               <p>스마트공장 구축지원(수정공고) · AX실증밸리 R&amp;D 접수 마감 · 희망리턴패키지 특화취업지원 심화 교육기관 마감 <span class="tag">(16:00)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-06">D-6</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-06">D-5</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.08</span>
             <div>
               <p>피지컬AI 현장실증 R&amp;D · 산업(패키지)·긴급대응 바우처 · 스케일업 기술사업화 2단계 R&amp;D 마감 · 2027 희망리턴패키지 재기사업화 홈플러스 피해 소상공인 마감 <span class="tag">(17:00 · 연장)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-08">D-8</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-08">D-7</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.11</span>
             <div>
               <p>2027년 1차 한국도로공사 중소기업 기술개발 지원사업 접수 마감</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-11">D-11</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-11">D-10</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.12</span>
             <div>
               <p>2027년 ICT 학점연계 프로젝트 인턴십 참여기업 모집 마감 <span class="tag">(17:00)</span> · 2027년 글로벌마케팅센터 1차 신규 입주기업 모집 마감 <span class="tag">(18:00)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-12">D-12</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-12">D-11</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.14</span>
             <div>
               <p>2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 마감 <span class="tag">(16:00)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-14">D-14</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-14">D-13</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.15</span>
             <div>
               <p>2027년 1차 서울어워드 우수제품 모집 마감 <span class="tag">(14:00)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-15">D-15</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-15">D-14</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.15</span>
             <div>
               <p>호스팅케이알 기본 네임서버 DNS 무료 제공 종료 <span class="tag">(23:59 · Cloudflare 이전 필요)</span></p>
-              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-15">D-15</span></div>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-15">D-14</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.20</span>
             <div>
               <p>K-브랜드분쟁 대응전략 지원사업 사전신청 마감</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-20">D-20</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-20">D-19</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.21</span>
             <div>
               <p>제조기반기업 공정자동화 · 로봇활용 제조혁신 지원 접수 마감</p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-21">D-21</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-01-21">D-20</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.24</span>
             <div>
               <p>카카오톡 봇 API 신규 제휴 신청 중단 <span class="tag">(00:00 · 봇스튜디오 이관)</span></p>
-              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-24">D-24</span></div>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-24">D-23</span></div>
             </div>
           </li>
           <li>
             <span class="d">01.27</span>
             <div>
               <p>Fusion 상업용 구독 구매 시한 <span class="tag">(Professional · 가격 보호 2회)</span></p>
-              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-27">D-27</span></div>
+              <div class="meta"><span class="tag">인프라</span><span class="dday" data-due="2027-01-27">D-26</span></div>
             </div>
           </li>
           <li>
             <span class="d">02.28</span>
             <div>
               <p>소공인 스마트제조 스마트역량교육 접수 마감 <span class="tag">(2027)</span></p>
-              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-02-28">D-59</span></div>
+              <div class="meta"><span class="tag">지원사업</span><span class="dday" data-due="2027-02-28">D-58</span></div>
             </div>
           </li>
           <li>
@@ -2548,10 +2660,11 @@
       <section class="panel">
         <h2><span class="dot"></span>이 페이지 안내</h2>
         <ul class="note">
-          <li>데이터 기준은 <b>2026-12-31 08:00 KST</b>이며, 일부 항목은 확인 전 상태입니다.</li>
+          <li>데이터 기준은 <b>2027-01-01 08:00 KST</b>이며, 일부 항목은 확인 전 상태입니다.</li>
           <li>D-Day는 접속한 날의 <b>한국시간</b> 날짜로 자동 계산됩니다.</li>
           <li>공개 공유용으로 <b>사업자등록번호, 금액, 고지서·운송장 번호, 상세 주소, 거래처명</b>은 표시하지 않았습니다.</li>
           <li>월세·관리비 송금과 세금계산서 발행은 <b>매월 말일 반복되는 정례 항목</b>으로, 금액·계좌·거래처 상세는 비공개입니다.</li>
+          <li>K-Startup은 시스템 점검(2026-12-31 18:00 ~ 2027-01-02 10:00)으로 2027-01-01 목록을 확인하지 못해, 기업마당·소상공인24·판판대로 목록을 기준으로 갱신했습니다.</li>
         </ul>
       </section>
 
@@ -2562,7 +2675,7 @@
 
 <footer class="wrap foot">
   <span>지니어스 메이커스 · (주)지니어스랩 — 사업 운영 현황판</span>
-  <span>데이터 기준 2026-12-31 08:00 KST · D-Day 자동 계산 (Asia/Seoul)</span>
+  <span>데이터 기준 2027-01-01 08:00 KST · D-Day 자동 계산 (Asia/Seoul)</span>
 </footer>
 
 <script>
